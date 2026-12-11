@@ -1,0 +1,6 @@
+# Extra packages for local_eval/ (4-bit loading of the 32B model on smaller GPUs, corpus download)
+-r requirements.txt
+bitsandbytes==0.50.2
+requests
+# analysis/ and tests/ need only the Python standard library, numpy, scipy and pytest
+pytest

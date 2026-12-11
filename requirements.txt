@@ -1,0 +1,18 @@
+# Packages used by the submitted solution (solution/), pinned to the exact versions of the challenge's
+# evaluation environment (requirements-participant.txt of the official starter kit). Python 3.10-3.12.
+# Install the CUDA build of torch that matches your driver, e.g.
+#   pip install torch==2.8.0 --index-url https://download.pytorch.org/whl/cu126
+torch==2.8.0
+transformers==5.17.0
+accelerate==1.15.0
+safetensors==0.8.0
+huggingface_hub==1.31.0
+sentence-transformers==6.0.1
+pymupdf==1.28.2
+pypdf==6.19.0
+numpy==2.2.6
+scipy==1.15.3
+nltk==3.10.3
+rapidfuzz==3.14.5
+# Optional (the code falls back to PyTorch SDPA attention if it is missing):
+# flash-attn==2.8.3.post2

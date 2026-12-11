@@ -1,0 +1,155 @@
+set,style,id,domain,explanatory,base_correct,full_correct
+organiser25,organiser,1,DONES,1,1,1
+organiser25,organiser,2,DONES,0,1,1
+organiser25,organiser,3,DONES,0,1,1
+organiser25,organiser,4,DONES,0,0,0
+organiser25,organiser,5,DONES,0,0,0
+organiser25,organiser,6,DONES,0,1,1
+organiser25,organiser,7,DONES,0,1,1
+organiser25,organiser,8,DONES,0,0,0
+organiser25,organiser,9,DONES,0,1,1
+organiser25,organiser,10,DONES,0,1,1
+organiser25,organiser,11,AI Papers,1,1,1
+organiser25,organiser,12,AI Papers,1,0,0
+organiser25,organiser,13,AI Papers,1,0,0
+organiser25,organiser,14,AI Papers,1,1,1
+organiser25,organiser,15,AI Papers,0,1,1
+organiser25,organiser,16,AI Papers,1,0,0
+organiser25,organiser,17,AI Papers,1,0,0
+organiser25,organiser,18,AI Papers,0,0,0
+organiser25,organiser,19,AI Papers,0,1,1
+organiser25,organiser,20,AI Papers,1,0,1
+organiser25,organiser,21,AI Papers,1,0,0
+organiser25,organiser,22,AI Papers,0,1,1
+organiser25,organiser,23,AI Papers,1,0,1
+organiser25,organiser,24,AI Papers,1,1,1
+organiser25,organiser,25,AI Papers,1,1,1
+f1exp,random-passage,405,DONES,1,1,1
+f1exp,random-passage,408,DONES,1,1,1
+f1exp,random-passage,410,DONES,1,1,0
+f1exp,random-passage,416,DONES,1,1,0
+f1exp,random-passage,419,DONES,1,1,1
+f1exp,random-passage,420,DONES,1,1,1
+f1exp,random-passage,421,DONES,1,1,1
+f1exp,random-passage,428,AI Papers,1,1,1
+f1exp,random-passage,430,AI Papers,1,1,1
+f1exp,random-passage,434,AI Papers,1,1,1
+f1exp,random-passage,435,AI Papers,1,0,1
+f1exp,random-passage,436,AI Papers,1,1,1
+f1exp,random-passage,439,AI Papers,1,1,1
+f1exp,random-passage,441,AI Papers,1,1,0
+f2exp,random-passage,501,DONES,1,1,1
+f2exp,random-passage,503,DONES,1,0,1
+f2exp,random-passage,505,DONES,1,1,1
+f2exp,random-passage,508,DONES,1,1,1
+f2exp,random-passage,510,DONES,1,1,1
+f2exp,random-passage,512,DONES,1,1,1
+f2exp,random-passage,519,DONES,1,1,1
+f2exp,random-passage,524,AI Papers,1,1,0
+f2exp,random-passage,529,AI Papers,1,1,1
+f2exp,random-passage,530,AI Papers,1,1,1
+f2exp,random-passage,532,AI Papers,1,1,1
+f2exp,random-passage,533,AI Papers,1,0,1
+f2exp,random-passage,534,AI Papers,1,1,1
+f2exp,random-passage,537,AI Papers,1,1,1
+f2exp,random-passage,538,AI Papers,1,1,1
+f2exp,random-passage,539,AI Papers,1,0,0
+f3exp,random-passage,602,DONES,1,0,1
+f3exp,random-passage,603,DONES,1,0,1
+f3exp,random-passage,604,DONES,1,1,0
+f3exp,random-passage,605,DONES,1,1,1
+f3exp,random-passage,607,DONES,1,1,1
+f3exp,random-passage,608,AI Papers,1,1,1
+f3exp,random-passage,611,AI Papers,1,1,1
+f3exp,random-passage,613,AI Papers,1,1,1
+f3exp,random-passage,614,AI Papers,1,1,1
+f3exp,random-passage,615,AI Papers,1,1,1
+f3exp,random-passage,616,AI Papers,1,1,1
+hexp,organiser-style,201,AI Papers,1,0,1
+hexp,organiser-style,202,AI Papers,1,1,1
+hexp,organiser-style,203,AI Papers,1,0,1
+hexp,organiser-style,204,AI Papers,1,1,1
+hexp,organiser-style,205,AI Papers,1,1,1
+hexp,organiser-style,206,AI Papers,1,1,1
+hexp,organiser-style,207,AI Papers,1,1,1
+hexp,organiser-style,208,AI Papers,1,1,1
+hexp,organiser-style,210,AI Papers,1,1,1
+hexp,organiser-style,211,DONES,1,1,1
+hexp,organiser-style,213,DONES,1,1,1
+hexp,organiser-style,215,DONES,1,1,1
+hexp,organiser-style,218,DONES,1,0,0
+rexp,organiser-style,302,DONES,1,1,1
+rexp,organiser-style,305,DONES,1,0,1
+rexp,organiser-style,306,DONES,1,0,0
+rexp,organiser-style,307,DONES,1,0,0
+rexp,organiser-style,309,DONES,1,1,1
+rexp,organiser-style,321,AI Papers,1,1,1
+rexp,organiser-style,322,AI Papers,1,1,1
+rexp,organiser-style,323,AI Papers,1,1,1
+rexp,organiser-style,324,AI Papers,1,1,1
+rexp,organiser-style,325,AI Papers,1,0,1
+rexp,organiser-style,326,AI Papers,1,0,0
+rexp,organiser-style,328,AI Papers,1,1,1
+rexp,organiser-style,329,AI Papers,1,1,1
+rexp,organiser-style,330,AI Papers,1,1,1
+rexp,organiser-style,331,AI Papers,1,1,1
+factual60,random-passage,401,DONES,0,1,1
+factual60,random-passage,402,DONES,0,1,1
+factual60,random-passage,403,DONES,0,1,1
+factual60,random-passage,404,DONES,0,1,1
+factual60,random-passage,406,DONES,0,1,1
+factual60,random-passage,407,DONES,0,1,1
+factual60,random-passage,409,DONES,0,1,1
+factual60,random-passage,411,DONES,0,1,1
+factual60,random-passage,412,DONES,0,0,0
+factual60,random-passage,413,DONES,0,1,1
+factual60,random-passage,414,DONES,0,1,1
+factual60,random-passage,415,DONES,0,1,1
+factual60,random-passage,417,DONES,0,1,1
+factual60,random-passage,418,DONES,0,1,1
+factual60,random-passage,422,DONES,0,1,1
+factual60,random-passage,423,DONES,0,1,1
+factual60,random-passage,424,DONES,0,1,1
+factual60,random-passage,425,DONES,0,1,1
+factual60,random-passage,426,DONES,0,1,1
+factual60,random-passage,427,AI Papers,0,1,1
+factual60,random-passage,429,AI Papers,0,1,1
+factual60,random-passage,431,AI Papers,0,1,1
+factual60,random-passage,432,AI Papers,0,1,1
+factual60,random-passage,433,AI Papers,0,1,1
+factual60,random-passage,437,AI Papers,0,1,1
+factual60,random-passage,438,AI Papers,0,1,1
+factual60,random-passage,440,AI Papers,0,1,1
+factual60,random-passage,442,AI Papers,0,1,1
+factual60,random-passage,443,AI Papers,0,0,0
+factual60,random-passage,444,AI Papers,0,1,1
+factual60,random-passage,502,DONES,0,1,1
+factual60,random-passage,504,DONES,0,1,1
+factual60,random-passage,506,DONES,0,0,0
+factual60,random-passage,507,DONES,0,0,0
+factual60,random-passage,509,DONES,0,0,0
+factual60,random-passage,511,DONES,0,1,1
+factual60,random-passage,513,DONES,0,1,1
+factual60,random-passage,514,DONES,0,1,1
+factual60,random-passage,515,DONES,0,1,1
+factual60,random-passage,516,DONES,0,1,1
+factual60,random-passage,517,DONES,0,1,1
+factual60,random-passage,518,DONES,0,1,1
+factual60,random-passage,520,DONES,0,1,1
+factual60,random-passage,521,AI Papers,0,1,1
+factual60,random-passage,522,AI Papers,0,1,1
+factual60,random-passage,523,AI Papers,0,1,1
+factual60,random-passage,525,AI Papers,0,1,1
+factual60,random-passage,526,AI Papers,0,1,1
+factual60,random-passage,527,AI Papers,0,1,1
+factual60,random-passage,528,AI Papers,0,0,0
+factual60,random-passage,531,AI Papers,0,0,0
+factual60,random-passage,535,AI Papers,0,1,1
+factual60,random-passage,536,AI Papers,0,0,0
+factual60,random-passage,540,AI Papers,0,1,1
+factual60,random-passage,541,AI Papers,0,1,1
+factual60,random-passage,601,DONES,0,0,0
+factual60,random-passage,606,DONES,0,0,0
+factual60,random-passage,609,AI Papers,0,1,1
+factual60,random-passage,610,AI Papers,0,1,1
+factual60,random-passage,612,AI Papers,0,1,1

@@ -1,0 +1,865 @@
+{
+ "organiser_regex": {
+  "1": [
+   [
+    "transition radiation",
+    "scintill"
+   ]
+  ],
+  "2": [
+   [
+    "destructive|intercept",
+    "diagnos|monitor|beam"
+   ]
+  ],
+  "3": [
+   [
+    "53\\.2"
+   ]
+  ],
+  "4": [
+   [
+    "heat exchanger",
+    "be-?7|7 ?be"
+   ]
+  ],
+  "5": [
+   [
+    "fispact",
+    "be-?7|7 ?be|tritium"
+   ]
+  ],
+  "6": [
+   [
+    "49\\.7"
+   ]
+  ],
+  "7": [
+   [
+    "hot trap",
+    "nitrogen"
+   ],
+   [
+    "nitrogen",
+    "\\b600\\b"
+   ]
+  ],
+  "8": [
+   [
+    "2\\.015"
+   ],
+   [
+    "97\\.5",
+    "impurity|ics"
+   ]
+  ],
+  "9": [
+   [
+    "\\b137\\b",
+    "\\b111\\b"
+   ]
+  ],
+  "10": [
+   [
+    "10 ?[\u00b5\u03bcu]sv",
+    "100 ?msv"
+   ]
+  ],
+  "11": [
+   [
+    "rq-?kmeans",
+    "collapse|rq-?vae"
+   ]
+  ],
+  "12": [
+   [
+    "project",
+    "immutable"
+   ]
+  ],
+  "13": [
+   [
+    "lush",
+    "dense",
+    "infinitely"
+   ],
+   [
+    "theorem 4\\.1",
+    "lush"
+   ]
+  ],
+  "14": [
+   [
+    "\\[0, ?1\\]|between 0 and 1|interval",
+    "metric"
+   ]
+  ],
+  "15": [
+   [
+    "etth",
+    "window"
+   ],
+   [
+    "w ?= ?24|24 and 36|\\b24\\b.{0,40}\\b36\\b"
+   ]
+  ],
+  "16": [
+   [
+    "relative activation"
+   ]
+  ],
+  "17": [
+   [
+    "covering",
+    "weight"
+   ]
+  ],
+  "18": [
+   [
+    "grok"
+   ]
+  ],
+  "19": [
+   [
+    "softmax",
+    "winstatflex|weight"
+   ]
+  ],
+  "20": [
+   [
+    "representation generator",
+    "unseen"
+   ]
+  ],
+  "21": [
+   [
+    "thinkmore",
+    "bayesian"
+   ]
+  ],
+  "22": [
+   [
+    "single transformation|single augmentation|individual transformation|composition of"
+   ]
+  ],
+  "23": [
+   [
+    "byzantine",
+    "resilien",
+    "\u03b1|alpha"
+   ]
+  ],
+  "24": [
+   [
+    "active learning"
+   ]
+  ],
+  "25": [
+   [
+    "spacing",
+    "convolution|time-invariant|lti"
+   ],
+   [
+    "selective copying",
+    "time-invariant|lti|convolution"
+   ]
+  ]
+ },
+ "organiser_doc": {
+  "11": "ai_onesearch",
+  "12": "ai_onb_macf",
+  "13": "ai_lush",
+  "14": "ai_revel",
+  "15": "ai_winstat",
+  "19": "ai_winstat",
+  "20": "ai_zerodiff",
+  "22": "ai_simclr",
+  "23": "ai_krum|ai_bulyan",
+  "24": "ai_gpais",
+  "25": "ai_mamba"
+ },
+ "own_benchmark_pages": {
+  "401": [
+   [
+    "dn_be7_dose",
+    1
+   ]
+  ],
+  "402": [
+   [
+    "dn_be7_dose",
+    1
+   ]
+  ],
+  "403": [
+   [
+    "dn_be7_dose",
+    1
+   ],
+   [
+    "dn_neutronics_isfnt",
+    23
+   ]
+  ],
+  "404": [
+   [
+    "dn_be7_t_xs_report",
+    5
+   ],
+   [
+    "dn_be7_t_xs_report",
+    6
+   ]
+  ],
+  "405": [
+   [
+    "dn_beam_instr_cas",
+    13
+   ]
+  ],
+  "406": [
+   [
+    "dn_beam_instr_intro",
+    11
+   ]
+  ],
+  "407": [
+   [
+    "dn_diag_hebt_ibic2019",
+    1
+   ],
+   [
+    "dn_diag_ibic2016",
+    1
+   ],
+   [
+    "dn_sddr_accel",
+    1
+   ]
+  ],
+  "408": [
+   [
+    "dn_diag_hebt_ibic2019",
+    1
+   ]
+  ],
+  "409": [
+   [
+    "dn_diag_hebt_ibic2019",
+    1
+   ]
+  ],
+  "410": [
+   [
+    "dn_eveda_purif",
+    1
+   ],
+   [
+    "dn_hydrogen_li",
+    1
+   ]
+  ],
+  "411": [
+   [
+    "dn_hftm_heat",
+    6
+   ]
+  ],
+  "412": [
+   [
+    "dn_hydrogen_li",
+    5
+   ]
+  ],
+  "413": [
+   [
+    "dn_ics_advances",
+    1
+   ],
+   [
+    "dn_lithium_systems",
+    13
+   ]
+  ],
+  "414": [
+   [
+    "dn_ics_advances",
+    1
+   ],
+   [
+    "dn_ics_shielding",
+    2
+   ],
+   [
+    "dn_li_loop_prelim",
+    4
+   ],
+   [
+    "dn_lithium_systems",
+    14
+   ]
+  ],
+  "415": [
+   [
+    "dn_ics_advances",
+    1
+   ]
+  ],
+  "416": [
+   [
+    "dn_li_loop_prelim",
+    5
+   ]
+  ],
+  "417": [
+   [
+    "dn_li_loop_prelim",
+    5
+   ],
+   [
+    "dn_lithium_systems",
+    7
+   ]
+  ],
+  "418": [
+   [
+    "dn_lithium_systems",
+    18
+   ]
+  ],
+  "419": [
+   [
+    "dn_logistics_maint",
+    12
+   ]
+  ],
+  "420": [
+   [
+    "dn_maint_vr",
+    2
+   ]
+  ],
+  "421": [
+   [
+    "dn_neutronics_fec2025",
+    6
+   ]
+  ],
+  "422": [
+   [
+    "dn_remote_maint",
+    14
+   ]
+  ],
+  "423": [
+   [
+    "dn_safety_inventory",
+    15
+   ]
+  ],
+  "424": [
+   [
+    "dn_target_diag",
+    3
+   ]
+  ],
+  "425": [
+   [
+    "dn_target_th",
+    3
+   ]
+  ],
+  "426": [
+   [
+    "dn_ics_advances",
+    1
+   ],
+   [
+    "dn_li_loop_prelim",
+    4
+   ]
+  ],
+  "427": [
+   [
+    "ai_bulyan",
+    7
+   ]
+  ],
+  "428": [
+   [
+    "ai_bulyan",
+    2
+   ]
+  ],
+  "429": [
+   [
+    "ai_krum",
+    2
+   ]
+  ],
+  "430": [
+   [
+    "ai_gpais",
+    14
+   ]
+  ],
+  "431": [
+   [
+    "ai_lush_spaces",
+    8
+   ],
+   [
+    "ai_lush_spaces",
+    9
+   ]
+  ],
+  "432": [
+   [
+    "ai_lush_spaces",
+    5
+   ]
+  ],
+  "433": [
+   [
+    "ai_lush_spaces",
+    5
+   ]
+  ],
+  "434": [
+   [
+    "ai_mamba",
+    34
+   ]
+  ],
+  "435": [
+   [
+    "ai_mamba",
+    12
+   ]
+  ],
+  "436": [
+   [
+    "ai_onb_macf",
+    12
+   ]
+  ],
+  "437": [
+   [
+    "ai_onesearch",
+    11
+   ]
+  ],
+  "438": [
+   [
+    "ai_onesearch",
+    10
+   ]
+  ],
+  "439": [
+   [
+    "ai_revel",
+    11
+   ]
+  ],
+  "440": [
+   [
+    "ai_revel",
+    10
+   ]
+  ],
+  "441": [
+   [
+    "ai_simclr",
+    13
+   ]
+  ],
+  "442": [
+   [
+    "ai_simclr",
+    7
+   ]
+  ],
+  "443": [
+   [
+    "ai_zerodiff",
+    9
+   ]
+  ],
+  "444": [
+   [
+    "ai_bulyan",
+    10
+   ]
+  ],
+  "501": [
+   [
+    "dn_be7_t_xs_report",
+    12
+   ]
+  ],
+  "502": [
+   [
+    "dn_beam_instr_cas",
+    39
+   ]
+  ],
+  "503": [
+   [
+    "dn_beam_instr_intro",
+    20
+   ]
+  ],
+  "504": [
+   [
+    "dn_diag_hebt_ibic2019",
+    3
+   ]
+  ],
+  "505": [
+   [
+    "dn_diag_ibic2016",
+    2
+   ]
+  ],
+  "506": [
+   [
+    "dn_h_sensor",
+    3
+   ]
+  ],
+  "507": [
+   [
+    "dn_hftm_heat",
+    4
+   ]
+  ],
+  "508": [
+   [
+    "dn_hydrogen_li",
+    2
+   ]
+  ],
+  "509": [
+   [
+    "dn_ics_shielding",
+    2
+   ],
+   [
+    "dn_lithium_systems",
+    7
+   ]
+  ],
+  "510": [
+   [
+    "dn_li_leaks",
+    4
+   ]
+  ],
+  "511": [
+   [
+    "dn_li_loop_prelim",
+    6
+   ]
+  ],
+  "512": [
+   [
+    "dn_lithium_systems",
+    14
+   ]
+  ],
+  "513": [
+   [
+    "dn_logistics_maint",
+    15
+   ]
+  ],
+  "514": [
+   [
+    "dn_maint_vr",
+    4
+   ]
+  ],
+  "515": [
+   [
+    "dn_neutronics_isfnt",
+    24
+   ]
+  ],
+  "516": [
+   [
+    "dn_remote_maint",
+    5
+   ]
+  ],
+  "517": [
+   [
+    "dn_safety_inventory",
+    9
+   ]
+  ],
+  "518": [
+   [
+    "dn_target_th",
+    1
+   ]
+  ],
+  "519": [
+   [
+    "dn_ics_shielding",
+    2
+   ],
+   [
+    "dn_lithium_systems",
+    7
+   ]
+  ],
+  "520": [
+   [
+    "dn_ics_shielding",
+    2
+   ],
+   [
+    "dn_lithium_systems",
+    14
+   ]
+  ],
+  "521": [
+   [
+    "ai_bulyan",
+    1
+   ]
+  ],
+  "522": [
+   [
+    "ai_bulyan",
+    11
+   ]
+  ],
+  "523": [
+   [
+    "ai_gpais",
+    11
+   ]
+  ],
+  "524": [
+   [
+    "ai_gpais",
+    15
+   ]
+  ],
+  "525": [
+   [
+    "ai_krum",
+    3
+   ]
+  ],
+  "526": [
+   [
+    "ai_krum",
+    12
+   ]
+  ],
+  "527": [
+   [
+    "ai_lush_spaces",
+    12
+   ],
+   [
+    "ai_lush_spaces",
+    13
+   ]
+  ],
+  "528": [
+   [
+    "ai_mamba",
+    25
+   ]
+  ],
+  "529": [
+   [
+    "ai_mamba",
+    5
+   ]
+  ],
+  "530": [
+   [
+    "ai_onb_macf",
+    3
+   ]
+  ],
+  "531": [
+   [
+    "ai_onb_macf",
+    16
+   ]
+  ],
+  "532": [
+   [
+    "ai_onesearch",
+    8
+   ]
+  ],
+  "533": [
+   [
+    "ai_revel",
+    9
+   ]
+  ],
+  "534": [
+   [
+    "ai_revel",
+    9
+   ]
+  ],
+  "535": [
+   [
+    "ai_simclr",
+    2
+   ]
+  ],
+  "536": [
+   [
+    "ai_simclr",
+    16
+   ]
+  ],
+  "537": [
+   [
+    "ai_winstat_mdpi",
+    10
+   ]
+  ],
+  "538": [
+   [
+    "ai_winstat_mdpi",
+    7
+   ]
+  ],
+  "539": [
+   [
+    "ai_zerodiff",
+    7
+   ]
+  ],
+  "540": [
+   [
+    "ai_zerodiff",
+    1
+   ]
+  ],
+  "541": [
+   [
+    "ai_simclr",
+    3
+   ]
+  ],
+  "601": [
+   [
+    "dn_beam_instr_intro",
+    11
+   ]
+  ],
+  "602": [
+   [
+    "dn_hydrogen_li",
+    5
+   ]
+  ],
+  "603": [
+   [
+    "dn_ics_advances",
+    1
+   ],
+   [
+    "dn_li_loop_prelim",
+    4
+   ],
+   [
+    "dn_lithium_systems",
+    13
+   ]
+  ],
+  "604": [
+   [
+    "dn_remote_maint",
+    4
+   ],
+   [
+    "dn_remote_maint",
+    5
+   ]
+  ],
+  "605": [
+   [
+    "dn_otr_fluorescence",
+    1
+   ]
+  ],
+  "606": [
+   [
+    "dn_be7_dose",
+    1
+   ]
+  ],
+  "607": [
+   [
+    "dn_beam_instr_cas",
+    2
+   ]
+  ],
+  "608": [
+   [
+    "ai_simclr",
+    6
+   ]
+  ],
+  "609": [
+   [
+    "ai_bulyan",
+    5
+   ]
+  ],
+  "610": [
+   [
+    "ai_gpais",
+    1
+   ]
+  ],
+  "611": [
+   [
+    "ai_onb_macf",
+    2
+   ]
+  ],
+  "612": [
+   [
+    "ai_mamba",
+    1
+   ]
+  ],
+  "613": [
+   [
+    "ai_onesearch",
+    1
+   ]
+  ],
+  "614": [
+   [
+    "ai_krum",
+    5
+   ]
+  ],
+  "615": [
+   [
+    "ai_revel",
+    20
+   ]
+  ],
+  "616": [
+   [
+    "ai_lush_spaces",
+    4
+   ]
+  ]
+ }
+}

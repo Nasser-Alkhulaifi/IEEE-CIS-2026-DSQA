@@ -1,0 +1,18 @@
+{
+ "601": "Must give about 44-45 Hz (44-46 Hz accepted), i.e. a quarter of the 30-turn value. 90 Hz or other values = wrong.",
+ "602": "Both needed: a 30 cm concrete wall (at 1 m from the trap) and the reason (dose rates of about 15 mSv/h in contact / 0.3 mSv/h at 1 m reduced to levels acceptable for workers).",
+ "603": "Must give the high affinity of yttrium for hydrogen isotopes (hydride formation); the higher hydrogen solubility than in lithium is optional.",
+ "604": "Must say the test cell is the most activated (highest radiation) area of the plant.",
+ "605": "Must say: to avoid direct irradiation of optical components (viewports, lenses).",
+ "606": "Both needed: significant effect, and theoretical total removal achievable with some increased ICS mass flow (about 1 %).",
+ "607": "Both needed: high-current beam energy can destroy the intercepting material; above ~100 MeV/u the penetration depth exceeds several cm.",
+ "608": "Must say h is the better representation because z is trained to be invariant to the transformations and loses information useful downstream.",
+ "609": "Must give n >= 4f + 3 and the two steps: select theta = n - 2f gradients with a resilient rule (e.g. Krum), then coordinate-wise average of the beta = theta - 2f values closest to the median.",
+ "610": "At least 3 of the 4 factors (adaptation to new tasks; competence in domains not trained for; learning from few data; acknowledging own limitations), nothing contradicting them.",
+ "611": "Must say changes to protected/immutable features make counterfactuals impractical or unethical (only realistically modifiable features should change).",
+ "612": "Must say selection (input-dependent parameters) makes the model time-varying so efficient convolutions cannot be used, hence the hardware-aware recurrent/scan algorithm.",
+ "613": "Must give fragmented computation and objective collisions across stages limiting the performance ceiling.",
+ "614": "Must say that with all vectors (incl. remote ones) colluding Byzantine workers can force the choice (of a Byzantine vector), and that restricting to the closest vectors excludes far-away vectors.",
+ "615": "Both needed: LIME; SHAP focuses too much on the locality of the example, LIME generalises better.",
+ "616": "Must say they are equivalent (lush iff numerical index 1)."
+}

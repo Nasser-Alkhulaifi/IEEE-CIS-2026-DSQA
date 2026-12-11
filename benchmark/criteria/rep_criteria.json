@@ -1,0 +1,94 @@
+{
+ "301": [
+  "volume 1.074 m3 and panel 1.8x1.8 m (3.24 m2)",
+  "depth ~0.33 m",
+  "fits within 0.36 m panel"
+ ],
+ "302": [
+  "C-trap leak highest",
+  "~130 mSv/h",
+  "PHX ~94 mSv/h"
+ ],
+ "303": [
+  "7Li(d,2n) ~83%",
+  "6Li(d,n) ~14.5%"
+ ],
+ "304": [
+  "~1.26e16 Bq/g from 1.89e15 Bq / 0.15 g",
+  "theoretical ~1.3e16 Bq/g from T1/2 53.3 d",
+  "consistent"
+ ],
+ "305": [
+  "20 mSv/year",
+  "243 work days -> ~10 uSv/h",
+  "30 cm concrete wall at 1 m"
+ ],
+ "306": [
+  "Phase 2: 5 MeV, 20% DC (~125 kW)",
+  "Phase 3: 40 MeV, 1% DC, 50 kW",
+  "Phase 2 higher"
+ ],
+ "307": [
+  "up to 55 MeV vs 14 MeV",
+  "O-16(n,2n)O-15 above 16 MeV",
+  "O-15 122 s"
+ ],
+ "308": [
+  "3.78 g/fpy",
+  "1.35e15 Bq/fpy"
+ ],
+ "309": [
+  "overall plant availability 70%",
+  "each system >90%"
+ ],
+ "321": [
+  "L/4-L/3 -> 72-96",
+  "w=60 used",
+  "GPU memory constraint",
+  "~half hour"
+ ],
+ "322": [
+  "contrastive loss causes information loss in z",
+  "g invariant to augmentations removes useful info",
+  "h before projection better"
+ ],
+ "323": [
+  "weights negatives by relative hardness via normalization+temperature",
+  "others need semi-hard negative mining"
+ ],
+ "324": [
+  "4.8 both",
+  "0.075*sqrt(BS) and 0.3*BS/256"
+ ],
+ "325": [
+  "real works on all but one task",
+  "complex helpful for continuous (audio/video), not discrete (text/DNA)"
+ ],
+ "326": [
+  "no materialised expanded state in HBM",
+  "load params to SRAM, recurrence in SRAM, write B x L x D",
+  "IO-bound"
+ ],
+ "327": [
+  "deterministic",
+  "based on data morphology / balls, not random"
+ ],
+ "328": [
+  "closed: predefined tasks; open: unknown/unforeseen tasks",
+  "operate in dynamic environments, new tasks with limited data reusing knowledge"
+ ],
+ "329": [
+  "SHAP stable neighbour selection",
+  "larger sigma -> larger neighbourhood -> more diverse neighbours"
+ ],
+ "330": [
+  "offline MCA cannot reflect online system",
+  "multiple recalls / thousands of features",
+  "compare with onlineMCA"
+ ],
+ "331": [
+  "SD may include unseen classes in training / huge data",
+  "ZeroDiff respects ZSL premise",
+  "diffusion as denoising generative paradigm"
+ ]
+}

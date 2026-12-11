@@ -1,0 +1,507 @@
+{
+ "401": {
+  "status": "ok",
+  "evidence": "dn_be7_dose.pdf p1, decay table: \"10 days 87.79%\".",
+  "proposed_fix": ""
+ },
+ "402": {
+  "status": "ok",
+  "evidence": "dn_be7_dose.pdf p1: model \"simplified by considering only the heat exchanger (HX), cold leg and cold trap\".",
+  "proposed_fix": ""
+ },
+ "403": {
+  "status": "ok",
+  "evidence": "dn_be7_dose.pdf p1: case F4 (0% trap eff.) \"HX1: 6.1% deposition, Cold leg: 93.9%\"; same split in dn_neutronics_isfnt p23 Case-4.",
+  "proposed_fix": ""
+ },
+ "404": {
+  "status": "ambiguous",
+  "evidence": "dn_be7_t_xs_report.pdf p5-6 Table 2: \"FZK-05 2005 update, 50 MeV\"; but p3-4 text: \"FZK-05 was published in 2008\".",
+  "proposed_fix": "Reword to \"...and which release year does the report's table of evaluated libraries give for it?\" or accept 2005 or 2008 (publication year) in CRIT; 50 MeV stays required."
+ },
+ "405": {
+  "status": "ok",
+  "evidence": "dn_beam_instr_cas.pdf p13: 10 eV, 10 mT \"the radius is rc ~1 mm\"; p11 escaping secondary electrons falsify the reading.",
+  "proposed_fix": ""
+ },
+ "406": {
+  "status": "ok",
+  "evidence": "dn_beam_instr_intro.pdf p11: 30 turns, 10 ohm \"low cut-off frequency would be some 180 Hz\" (177 Hz computed); long low-duty pulses: \"droop\".",
+  "proposed_fix": ""
+ },
+ "407": {
+  "status": "ok",
+  "evidence": "dn_diag_hebt_ibic2019.pdf p1: RFQ accelerates ions \"from 100 keV up to 5 MeV\" (same in dn_diag_ibic2016 p1, dn_sddr_accel p1).",
+  "proposed_fix": ""
+ },
+ "408": {
+  "status": "ok",
+  "evidence": "dn_diag_hebt_ibic2019.pdf p1: compact design, diagnostics cannot be integrated, so beam \"cannot be fully characterized once the accelerator is fully assembled\".",
+  "proposed_fix": ""
+ },
+ "409": {
+  "status": "ok",
+  "evidence": "dn_diag_hebt_ibic2019.pdf p1: \"gamma dose rate of between 1 Sv h-1 to 10 Sv h-1\", neutron fluence 1e8 cm-2 s-1.",
+  "proposed_fix": ""
+ },
+ "410": {
+  "status": "ok",
+  "evidence": "dn_eveda_purif.pdf p1: \"two 40 MeV-deuteron beams with a total current of 250 mA\", Li at 20 m/s; DONES 40 MeV/125 mA, ~15 m/s (dn_hydrogen_li p1).",
+  "proposed_fix": ""
+ },
+ "411": {
+  "status": "ok",
+  "evidence": "dn_hftm_heat.pdf p6: long-side velocity \"about 35% higher\"; \"Re numbers in channels vary from 1500 to 10200\".",
+  "proposed_fix": ""
+ },
+ "412": {
+  "status": "ok",
+  "evidence": "dn_hydrogen_li.pdf p5 Table 7 (8 kg Y, 100 um, contact): 56Co 493.94, 58Co 483.94, 54Mn 90.80, total 1419.55 uSv/h (whole table checked).",
+  "proposed_fix": ""
+ },
+ "413": {
+  "status": "ok",
+  "evidence": "dn_ics_advances.pdf p1: H target \"<= 10 wppm\", N target \"<= 30 wppm\"; same in dn_lithium_systems p13 Table 4.",
+  "proposed_fix": ""
+ },
+ "414": {
+  "status": "ambiguous",
+  "evidence": "dn_ics_advances.pdf p1: titanium-based sponge, \"Optimal working temperature 550-600 C\"; but dn_li_loop_prelim p4 N-trap \"500-600 C nominal\", dn_ics_shielding p2 \"500-600C\", dn_lithium_systems p14 Ti getter \"at 600 C\".",
+  "proposed_fix": "Accept titanium (sponge/getter) with 550-600 C and also 500-600 C or ~600 C, or anchor the question to the ICS-advances poster (\"according to the recent ICS advances...\")."
+ },
+ "415": {
+  "status": "ok",
+  "evidence": "dn_ics_advances.pdf p1 \"Major update\": nominal Li temperature \"from 250 C to 300 C\"; \"Increase of three time the flow rate through the traps\".",
+  "proposed_fix": ""
+ },
+ "416": {
+  "status": "ok",
+  "evidence": "dn_li_loop_prelim.pdf p5: 93 kPa (all flow through PL) + 2.54 kPa back-pressure = 95.5 kPa; with 10% margin \"results hence 0.105 MPa\".",
+  "proposed_fix": ""
+ },
+ "417": {
+  "status": "ok",
+  "evidence": "dn_li_loop_prelim.pdf p5: PHRS \"overall pressure drop ... 0.4 MPa\"; EMP-1 head \"0.44 MPa\" (10% margin); dn_lithium_systems p7 \"4 bar\" consistent.",
+  "proposed_fix": ""
+ },
+ "418": {
+  "status": "ok",
+  "evidence": "dn_lithium_systems.pdf p18: std. deviation \"remaining below 0.4 mm\"; spot \"3.8 mm at 8 m distance (whilst 2 mm at 4.5 m)\".",
+  "proposed_fix": ""
+ },
+ "419": {
+  "status": "ok",
+  "evidence": "dn_logistics_maint.pdf p12: Class A = effective dose \"greater than 6 mSv yr-1\", or >15 mSv/yr lens, >150 mSv/yr skin/extremities.",
+  "proposed_fix": ""
+ },
+ "420": {
+  "status": "ok",
+  "evidence": "dn_maint_vr.pdf p2 MMx entry: maintenance room \"Limited permanence (yellow)\"; \"Type of maintenance: Preventive\"; \"Method: Remote Handling\"; beam off.",
+  "proposed_fix": ""
+ },
+ "421": {
+  "status": "ok",
+  "evidence": "dn_neutronics_fec2025.pdf p6: back-streaming neutrons dominant in TIR/vault (beam duct collimation); \"surface source was generated at the TIR boundary\".",
+  "proposed_fix": ""
+ },
+ "422": {
+  "status": "ok",
+  "evidence": "dn_remote_maint.pdf p14 Table 2: AGV KuKa UTV-2, \"Payload capacity: 3 t\", omnidirectional, \"Accuracy: 3 mm\".",
+  "proposed_fix": ""
+ },
+ "423": {
+  "status": "ok",
+  "evidence": "dn_safety_inventory.pdf p15: four categories SC1/SF, SC1/S, SC2 (non-damage to SC1), non-seismic.",
+  "proposed_fix": ""
+ },
+ "424": {
+  "status": "ok",
+  "evidence": "dn_target_diag.pdf p3: AMCW LiDAR ~100 um accuracy (550 MHz); \"within 1 ms per point and <100 ms per line\".",
+  "proposed_fix": ""
+ },
+ "425": {
+  "status": "ok",
+  "evidence": "dn_target_th.pdf p3: 25x260 mm2 nozzle inlet \"constant flow velocity of 1.875 m/s\", i.e. \"target flow velocity of 15 m/s\"; inlet 300 C.",
+  "proposed_fix": ""
+ },
+ "426": {
+  "status": "fix_criteria",
+  "evidence": "dn_ics_advances.pdf p1: H-trap getter is yttrium, H-traps \"Isothermal working conditions (250-300 C)\"; Ti sponge is the N getter (550-600 C); dn_li_loop_prelim p4: H-trap 280-300 C, N-trap 500-600 C.",
+  "proposed_fix": "CRIT: require only rejection of the premise (H-trap uses yttrium; titanium sponge is the nitrogen getter). Stating the Y-trap temperature (250-300 / 280-300 C) or the N-trap temperature (550-600, also 500-600 C) is optional and must not be penalised."
+ },
+ "427": {
+  "status": "ambiguous",
+  "evidence": "ai_bulyan.pdf p7 sec 5.2.2: \"30 non-Byzantines + 9 Byzantines\", batch 83/128; but sec 5.2.1 attack experiments use Krum/GeoMed 30+27 (MNIST), 21+18 (CIFAR-10), Brute 6+5 with batch 256.",
+  "proposed_fix": "Reword: \"In the Bulyan paper's experiments comparing Krum, GeoMed and Bulyan (Sec. 5.2.2) on MNIST and CIFAR-10, ...\"; reference unchanged."
+ },
+ "428": {
+  "status": "ok",
+  "evidence": "ai_bulyan.pdf p2: with typical batch sizes Bulyan \"is comparable to the speed of averaging (the fastest aggregation rule)\".",
+  "proposed_fix": ""
+ },
+ "429": {
+  "status": "ok",
+  "evidence": "ai_krum.pdf p2/p4 Lemma 1: \"no linear combination ... can tolerate a single Byzantine worker\".",
+  "proposed_fix": ""
+ },
+ "430": {
+  "status": "ok",
+  "evidence": "ai_gpais.pdf p14: \"Gato [28], a general purpose agent that may use text and images\".",
+  "proposed_fix": ""
+ },
+ "431": {
+  "status": "ok",
+  "evidence": "ai_lush_spaces.pdf p8-9, Thm 4.1 (i)=>(ii): points 2*pi*k/n \"form an 2pi/n -net of [0, 2pi]\", indices split into disjoint sets A_k.",
+  "proposed_fix": ""
+ },
+ "432": {
+  "status": "ok",
+  "evidence": "ai_lush_spaces.pdf p5 Prop. 2.5 (RNP, n(X)=1): \"In particular, X* is lush.\"",
+  "proposed_fix": ""
+ },
+ "433": {
+  "status": "ok",
+  "evidence": "ai_lush_spaces.pdf p5 sec. 3 \"Lush renormings\": separable space containing an isomorphic copy of c0 can be equivalently renormed to be lush.",
+  "proposed_fix": ""
+ },
+ "434": {
+  "status": "ok",
+  "evidence": "ai_mamba.pdf p34 Table 13 at 2^20: HyenaDNA 1.4M 54.87, Mamba 7M 81.31; random guessing 20%.",
+  "proposed_fix": ""
+ },
+ "435": {
+  "status": "ok",
+  "evidence": "ai_mamba.pdf p12 Table 3 averages: Pythia-1B 51.9, Mamba-790M 57.1. Note: dx_mamba2 p29/p52 lists the same models with 8-task averages 49.0/53.0; question correctly anchors to the Mamba paper.",
+  "proposed_fix": ""
+ },
+ "436": {
+  "status": "ok",
+  "evidence": "ai_onb_macf.pdf p12: \"graphically summarized in the form of radial plots\"; metrics rescaled 0 to 1, higher = better.",
+  "proposed_fix": ""
+ },
+ "437": {
+  "status": "ambiguous",
+  "evidence": "ai_onesearch.pdf p11 text: RQ-OPQ + long sequence \"improve item CTR by 1.45%, PV CTR by 1.40%\"; but Table 8 values are vs online MCA and OneSearch1 (without them) is -1.10%/-2.06%, so the increment is +2.55/+3.46 pts.",
+  "proposed_fix": "Reword: \"what item CTR and PV CTR gains over the online MCA did OneSearch2 (with RQ-OPQ and long behaviour sequences) achieve?\"; keep +1.45%/+1.40%."
+ },
+ "438": {
+  "status": "ok",
+  "evidence": "ai_onesearch.pdf p10 Table 6, order HR@350: User SIDs -0.94, Seq_short -3.43, Seq_long -2.26, sliding window -1.95.",
+  "proposed_fix": ""
+ },
+ "439": {
+  "status": "ok",
+  "evidence": "ai_revel.pdf p11: \"as the number of features increases, the Prescriptivity metric gets worse\"; fewer features need fewer changes to flip the class.",
+  "proposed_fix": ""
+ },
+ "440": {
+  "status": "ok",
+  "evidence": "ai_revel.pdf p10: benchmarks CIFAR10, CIFAR100, FashionMNIST and \"EMNIST balanced\".",
+  "proposed_fix": ""
+ },
+ "441": {
+  "status": "ok",
+  "evidence": "ai_simclr.pdf p13 Table B.1, batch 256 / 100 epochs: \"57.5 / 62.8\" (linear / square-root).",
+  "proposed_fix": ""
+ },
+ "442": {
+  "status": "ok",
+  "evidence": "ai_simclr.pdf p7 Table 6: ResNet-50 69.3 top-1; ResNet-50 (4x) 76.5 top-1.",
+  "proposed_fix": ""
+ },
+ "443": {
+  "status": "ok",
+  "evidence": "ai_zerodiff.pdf p9 Table 3 AWA2 H: row a (G+Dadv) 67.0, row b (+Ddiff) 72.9; ZeroDiff++ ablation uses other components (no conflict).",
+  "proposed_fix": ""
+ },
+ "444": {
+  "status": "ok",
+  "evidence": "ai_bulyan.pdf p10 App. A.1 Definition 2: \"(alpha, f) in [0, pi/2] x [0 .. n]\". (Krum uses 0 <= alpha < pi/2; question anchored to Bulyan appendix.)",
+  "proposed_fix": ""
+ },
+ "501": {
+  "status": "ok",
+  "evidence": "dn_be7_t_xs_report.pdf p12: FZK-05 agrees \"up to 10 - 12 MeV\", above it \"slightly underestimates\" Hagiwara; follows Handbook-87 until 12 MeV.",
+  "proposed_fix": ""
+ },
+ "502": {
+  "status": "ok",
+  "evidence": "dn_beam_instr_cas.pdf p39: \"sigma12 is called covariance\", correlation between x and x', related to ellipse orientation.",
+  "proposed_fix": ""
+ },
+ "503": {
+  "status": "ok",
+  "evidence": "dn_beam_instr_intro.pdf p20: luminosity inversely proportional to emittance; hadron emittance \"not appreciably reduced\" by radiation damping.",
+  "proposed_fix": ""
+ },
+ "504": {
+  "status": "ok",
+  "evidence": "dn_diag_hebt_ibic2019.pdf p3 (TIR): \"DCCT and ACCT) will be installed for average and peak beam current measurement respectively\".",
+  "proposed_fix": ""
+ },
+ "505": {
+  "status": "ok",
+  "evidence": "dn_diag_ibic2016.pdf p2: aperture at least 300 mm and high debunching; simulated BPM \"output of around 20 mV\".",
+  "proposed_fix": ""
+ },
+ "506": {
+  "status": "ok",
+  "evidence": "dn_h_sensor.pdf p3: Nb selected; counter-electrode in contact with internal standard \"acts as the EC reference electrode\".",
+  "proposed_fix": ""
+ },
+ "507": {
+  "status": "ok",
+  "evidence": "dn_hftm_heat.pdf p4: \"6 compartments are filled with capsules. Each compartment contains 4 capsules. Two other compartments contain reflectors.\"",
+  "proposed_fix": ""
+ },
+ "508": {
+  "status": "ok",
+  "evidence": "dn_hydrogen_li.pdf p2: H-trap collects ACPs \"due to the internal structure and the low velocity field\".",
+  "proposed_fix": ""
+ },
+ "509": {
+  "status": "ok",
+  "evidence": "dn_ics_shielding.pdf p2: loop at maximum level \"8.83 m3\"; tank capacity \"set at 12.1 m3\". Note: other docs give 12.50 m3 incl. ICS (dn_lithium_systems p7) and ~14 m3 inventory - different quantities; wording anchors here.",
+  "proposed_fix": ""
+ },
+ "510": {
+  "status": "fix_criteria",
+  "evidence": "dn_li_leaks.pdf p4: \"54Mn remains below its saturation limit throughout the loop, and thus is unaffected by the C-Trap\"; also \"does not saturate at loop temperature\".",
+  "proposed_fix": "CRIT: require 54Mn + stays below its saturation/solubility limit (throughout the loop) so the cold trap does not reduce it; make the explicit 190 C optional."
+ },
+ "511": {
+  "status": "ok",
+  "evidence": "dn_li_loop_prelim.pdf p6: 6\" ND support \"Fh = 16.7 kN\" horizontal, \"Fv = 46.4 kN\" vertical.",
+  "proposed_fix": ""
+ },
+ "512": {
+  "status": "ok",
+  "evidence": "dn_lithium_systems.pdf p14: high N, unbound 7Be below ppb; \"Most of the isotope should be found in the form of Be3N2\".",
+  "proposed_fix": ""
+ },
+ "513": {
+  "status": "ok",
+  "evidence": "dn_logistics_maint.pdf p15: \"We recommend documenting the criteria used for these estimates\" for consistent later updates by different people.",
+  "proposed_fix": ""
+ },
+ "514": {
+  "status": "ok",
+  "evidence": "dn_maint_vr.pdf p4: \"definitive design is 2025\", then Project Team of IFMIF DONES Espana Consortium takes over.",
+  "proposed_fix": ""
+ },
+ "515": {
+  "status": "ok",
+  "evidence": "dn_neutronics_isfnt.pdf p24: decay gamma source files collected \"using unified the cR2S (common R2S) format\".",
+  "proposed_fix": ""
+ },
+ "516": {
+  "status": "ok",
+  "evidence": "dn_remote_maint.pdf p5: corrective maintenance \"in the unlikely case of their failure\": \"the PCPs, the TC liner, and the RBSBs\".",
+  "proposed_fix": ""
+ },
+ "517": {
+  "status": "ok",
+  "evidence": "dn_safety_inventory.pdf p9 Table 2: RAS 1 loss of Li loop flow due to EMP trip; RAS 3 Li loss from large break at EMP outlet.",
+  "proposed_fix": ""
+ },
+ "518": {
+  "status": "ok",
+  "evidence": "dn_target_th.pdf p1: \"47.4x10^6 fluid and 14x10^6 structure cells\"; new heating \"no significant changes\" in Li temperature.",
+  "proposed_fix": ""
+ },
+ "519": {
+  "status": "ok",
+  "evidence": "dn_ics_shielding.pdf p2: loop charged \"using argon gas to pressurize the Dump Tank\"; dn_lithium_systems p7 Ar supply.",
+  "proposed_fix": ""
+ },
+ "520": {
+  "status": "ok",
+  "evidence": "dn_ics_shielding.pdf p2: pressure-resistance test \"0.95 MPa\"; \"Nitrogen Trap is installed in the Dump Tank\". (dn_lithium_systems p14 shows NT as tank connected to DT; question anchored here.)",
+  "proposed_fix": ""
+ },
+ "521": {
+  "status": "ok",
+  "evidence": "ai_bulyan.pdf p1: margin of poisoning \"Omega(f(d)), where f(d) increases at least like sqrt(d)\".",
+  "proposed_fix": ""
+ },
+ "522": {
+  "status": "ok",
+  "evidence": "ai_bulyan.pdf p11 App. A.3: if 2 f sigma < (n-f)||G||_p then ||E[F]-G||_p < ||G||_p, so <E[F], G> > 0.",
+  "proposed_fix": ""
+ },
+ "523": {
+  "status": "ok",
+  "evidence": "ai_gpais.pdf p11: meta-learning model acquires meta-knowledge; base model uses it for few-shot learning on new tasks.",
+  "proposed_fix": ""
+ },
+ "524": {
+  "status": "ok",
+  "evidence": "ai_gpais.pdf p15: modular network, encoders to common format, decoders to diverse modalities; \"not available at the time of writing\".",
+  "proposed_fix": ""
+ },
+ "525": {
+  "status": "ok",
+  "evidence": "ai_krum.pdf p3: synchronous; missing vector treated as \"the default value\" 0.",
+  "proposed_fix": ""
+ },
+ "526": {
+  "status": "ok",
+  "evidence": "ai_krum.pdf p12: h_t = Q(x_t); \"By the quasi-martingale convergence theorem\" h_t converges a.s.",
+  "proposed_fix": ""
+ },
+ "527": {
+  "status": "ok",
+  "evidence": "ai_lush_spaces.pdf p12-13: infinite-dimensional summands case, \"delta = epsilon/(n + 3)\".",
+  "proposed_fix": ""
+ },
+ "528": {
+  "status": "ok",
+  "evidence": "ai_mamba.pdf p25 App. B.1: long-convolution models \"cannot do fast autoregressive inference directly\". NOTE: only in chunk 71 flagged is_ref=True (invisible to sub_v6 retrieval and grepdoc.py).",
+  "proposed_fix": ""
+ },
+ "529": {
+  "status": "ok",
+  "evidence": "ai_mamba.pdf p5: attention \"does not compress context at all\"; KV cache -> linear-time inference, quadratic-time training.",
+  "proposed_fix": ""
+ },
+ "530": {
+  "status": "ok",
+  "evidence": "ai_onb_macf.pdf p3: understandable because \"it is contrastive\" and expressible in few feature/value terms, natural language.",
+  "proposed_fix": ""
+ },
+ "531": {
+  "status": "ok",
+  "evidence": "ai_onb_macf.pdf p16: ONB-MACF selects Class, NICE Gender and Age (immutable, bias-inducing); \"cannot pass the auditability test\".",
+  "proposed_fix": ""
+ },
+ "532": {
+  "status": "ok",
+  "evidence": "ai_onesearch.pdf p8 eq. 8: r(q,i) = 2*lambda*Ctr_i*Cvr_i / (Ctr_i + Cvr_i).",
+  "proposed_fix": ""
+ },
+ "533": {
+  "status": "ok",
+  "evidence": "ai_revel.pdf p9: cosine x (1 - | ||A_r||-||A'_r|| | / max norm); equal magnitude -> \"exactly the cosine similarity\".",
+  "proposed_fix": ""
+ },
+ "534": {
+  "status": "ok",
+  "evidence": "ai_revel.pdf p9: \"All deterministic methods will score 1 in this metric\".",
+  "proposed_fix": ""
+ },
+ "535": {
+  "status": "ok",
+  "evidence": "ai_simclr.pdf p2: crop+resize, color distortion, Gaussian blur; \"combination of random crop and color distortion is crucial\".",
+  "proposed_fix": ""
+ },
+ "536": {
+  "status": "ok",
+  "evidence": "ai_simclr.pdf p16 App. B.8.1: mean per-class accuracy for FGVC Aircraft; \"11-point mAP\" for VOC 2007. NOTE: only in chunk 52 flagged is_ref=True (invisible to sub_v6 retrieval and grepdoc.py).",
+  "proposed_fix": ""
+ },
+ "537": {
+  "status": "ok",
+  "evidence": "ai_winstat_mdpi.pdf p10: \"same weighted scheme as WinStatFlex but replaces tAPE with TPE\".",
+  "proposed_fix": ""
+ },
+ "538": {
+  "status": "ok",
+  "evidence": "ai_winstat_mdpi.pdf p7: \"position-dependent rotation matrix\" applied to Q and K; relative positions via multiplicative phase shifts.",
+  "proposed_fix": ""
+ },
+ "539": {
+  "status": "ok",
+  "evidence": "ai_zerodiff.pdf p7 eq. 14: kappa_t (N2D ratio) = 1 - sqrt(prod(1-beta_j)) (root sign lost in parse); gamma >= 0 controls alignment strength.",
+  "proposed_fix": ""
+ },
+ "540": {
+  "status": "ok",
+  "evidence": "ai_zerodiff.pdf p1: scarcity of seen-class samples -> marked drop; \"largely attributable to spurious visual-semantic correlations\".",
+  "proposed_fix": ""
+ },
+ "541": {
+  "status": "fix_criteria",
+  "evidence": "ai_simclr.pdf p3: no memory bank; batch 8192 gives \"16382 negative examples\". But dx_simclr_v2.pdf p3/p5: SimCLRv2 adds a MoCo memory, \"memory buffer is set to 64K\".",
+  "proposed_fix": "CRIT: add that mentioning SimCLRv2's 64K MoCo buffer as a separate paper is acceptable when the premise is rejected for SimCLR; giving 64K (or any size) as SimCLR's memory bank = wrong."
+ },
+ "601": {
+  "status": "ok",
+  "evidence": "dn_beam_instr_intro.pdf p11: f_cL = R_L/(2*pi*A_L*n^2); 30 turns \"some 180 Hz\" (177 computed), so 60 turns -> ~44 Hz.",
+  "proposed_fix": ""
+ },
+ "602": {
+  "status": "ok",
+  "evidence": "dn_hydrogen_li.pdf p5: 30 cm concrete wall at 1 m reduces dose to worker limits; contact 13.7-15.1 mSv/h, 0.28-0.31 mSv/h at 1 m.",
+  "proposed_fix": ""
+ },
+ "603": {
+  "status": "fix_criteria",
+  "evidence": "dn_ics_advances.pdf p1: Y chosen for \"high chemical affinity with H isotopes\" (hydrides) and solubility higher than Li; but dn_lithium_systems p13 gives only affinity (partition coeff. ~1e3), dn_li_loop_prelim p4 \"higher affinity to hydrogen than Li\".",
+  "proposed_fix": "CRIT: require high chemical affinity for hydrogen isotopes (hydride formation / higher than lithium); make the solubility point optional."
+ },
+ "604": {
+  "status": "ok",
+  "evidence": "dn_remote_maint.pdf p4-5: \"The TC is the most activated area of DONES plant\", maintenance via RH.",
+  "proposed_fix": ""
+ },
+ "605": {
+  "status": "ok",
+  "evidence": "dn_otr_fluorescence.pdf p1: under vacuum a mirror is used \"to avoid direct irradiation of optical components\".",
+  "proposed_fix": ""
+ },
+ "606": {
+  "status": "ok",
+  "evidence": "dn_be7_dose.pdf p1: temperature effect (250-300 C) \"is significant\", theoretical total removal with some increased ICS flow (e.g. 1%).",
+  "proposed_fix": ""
+ },
+ "607": {
+  "status": "ok",
+  "evidence": "dn_beam_instr_cas.pdf p2: high current energy destroys material; above ~100 MeV/u \"penetration depth reaches more than several cm\".",
+  "proposed_fix": ""
+ },
+ "608": {
+  "status": "ok",
+  "evidence": "ai_simclr.pdf p6: h better (>10%) than z = g(h); z \"trained to be invariant to data transformation\", g removes useful info.",
+  "proposed_fix": ""
+ },
+ "609": {
+  "status": "ok",
+  "evidence": "ai_bulyan.pdf p5: \"requires n >= 4f + 3\"; select theta = n-2f via A; average of beta = theta-2f closest to coordinate median.",
+  "proposed_fix": ""
+ },
+ "610": {
+  "status": "ok",
+  "evidence": "ai_gpais.pdf p1: factors: new-task adaptation, untrained domains, few data, \"proactive acknowledgment of their own limitations\".",
+  "proposed_fix": ""
+ },
+ "611": {
+  "status": "ok",
+  "evidence": "ai_onb_macf.pdf p2: ignoring protected/immutable features renders counterfactuals \"impractical or unethical\".",
+  "proposed_fix": ""
+ },
+ "612": {
+  "status": "ok",
+  "evidence": "ai_mamba.pdf p1: selection \"prevents the use of efficient convolutions\", hence hardware-aware parallel algorithm in recurrent mode.",
+  "proposed_fix": ""
+ },
+ "613": {
+  "status": "ok",
+  "evidence": "ai_onesearch.pdf p1: MCA suffers \"fragmented computation and optimization objective collisions\", limiting performance ceiling; p2 later stages see only top-k.",
+  "proposed_fix": ""
+ },
+ "614": {
+  "status": "ok",
+  "evidence": "ai_krum.pdf p5: rule using all vectors lets colluding Byzantines force the choice; Krum must \"preclude the vectors that are too far away\".",
+  "proposed_fix": ""
+ },
+ "615": {
+  "status": "ok",
+  "evidence": "ai_revel.pdf p20: \"LIME behaves better than SHAP\" because SHAP focuses too much on locality, LIME generalizes better.",
+  "proposed_fix": ""
+ },
+ "616": {
+  "status": "ok",
+  "evidence": "ai_lush_spaces.pdf p4 Remark 2.2: RNP space \"X is lush if and only if n(X) = 1\".",
+  "proposed_fix": ""
+ }
+}

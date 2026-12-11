@@ -1,0 +1,74 @@
+# Reconstructed proxy corpus for the 25 organiser sample questions.
+# The official corpus is not released; these are the open-access source papers we could
+# identify, plus related "distractor" documents from the same source sites.
+# format: <file name> <url>
+#
+# ---------------- AI papers: likely sources of sample questions ----------------
+ai_onesearch.pdf          https://arxiv.org/pdf/2509.03236
+ai_onb_macf.pdf           https://arxiv.org/pdf/2405.12326
+ai_lush_spaces.pdf        https://www.ugr.es/local/mmartins/Curriculum/Papers/2009-BKMM-lush.pdf
+ai_revel.pdf              https://arxiv.org/pdf/2211.06154
+ai_winstat_preprint.pdf   https://www.preprints.org/manuscript/202511.0197/v1/download
+ai_winstat_mdpi.pdf       https://www.mdpi.com/2504-4990/8/1/7/pdf
+ai_fcm_dynamic.pdf        https://documentserver.uhasselt.be/bitstream/1942/35890/2/FCMStateSpace-TFS%20%281%29.pdf
+ai_zerodiff.pdf           https://arxiv.org/pdf/2406.02929
+ai_simclr.pdf             https://arxiv.org/pdf/2002.05709
+ai_krum.pdf               https://arxiv.org/pdf/1703.02757
+ai_bulyan.pdf             https://arxiv.org/pdf/1802.07927
+ai_gpais.pdf              https://arxiv.org/pdf/2307.14283
+ai_mamba.pdf              https://arxiv.org/pdf/2312.00752
+# ---------------- AI distractors ----------------
+dx_simclr_v2.pdf          https://arxiv.org/pdf/2006.10029
+dx_moco.pdf               https://arxiv.org/pdf/1911.05722
+dx_byol.pdf               https://arxiv.org/pdf/2006.07733
+dx_s4.pdf                 https://arxiv.org/pdf/2111.00396
+dx_mamba2.pdf             https://arxiv.org/pdf/2405.21060
+dx_transformer.pdf        https://arxiv.org/pdf/1706.03762
+dx_pe_survey.pdf          https://arxiv.org/pdf/2502.12370
+dx_chess_nosearch.pdf     https://arxiv.org/pdf/2402.04494
+dx_chess_ood.pdf          https://arxiv.org/pdf/2510.20783
+dx_fair_diffusion.pdf     https://arxiv.org/pdf/2302.10893
+dx_fairt2i.pdf            https://arxiv.org/pdf/2502.03826
+dx_prompting_stereo.pdf   https://arxiv.org/pdf/2509.00849
+dx_lime.pdf               https://arxiv.org/pdf/1602.04938
+dx_dice.pdf               https://arxiv.org/pdf/1905.07697
+dx_fedavg.pdf             https://arxiv.org/pdf/1602.05629
+dx_tiger.pdf              https://arxiv.org/pdf/2305.05065
+dx_zerodiff_pp.pdf        https://arxiv.org/pdf/2602.12401
+dx_fclswgan.pdf           https://arxiv.org/pdf/1712.00981
+dx_lush_convexity.pdf     https://arxiv.org/pdf/0811.0808
+dx_numindex_duality.pdf   https://arxiv.org/pdf/math/0509374
+dx_lush_ri_spaces.pdf     https://arxiv.org/pdf/1103.1282
+dx_scd_spaces.pdf         https://arxiv.org/pdf/0809.2723
+dx_qfcm.pdf               https://documentserver.uhasselt.be/bitstream/1942/45182/2/ACFrOg.pdf
+# ---------------- IFMIF-DONES documents ----------------
+dn_otr_fluorescence.pdf   https://indico.jacow.org/event/95/contributions/13969/attachments/2372/8717/WEP6074_edited_version.pdf
+dn_diag_ibic2016.pdf      https://epaper.kek.jp/ibic2016/papers/mopg32.pdf
+dn_diag_hebt_ibic2019.pdf https://jacow.org/ibic2019/papers/MOPP042.pdf
+dn_target_diag.pdf        https://publikationen.bibliothek.kit.edu/1000172153/153391828
+dn_be7_dose.pdf           https://publikationen.bibliothek.kit.edu/1000124689/89938803
+dn_safety_inventory.pdf   https://www.mdpi.com/2313-576X/5/4/74/pdf
+dn_hydrogen_li.pdf        https://publikationen.bibliothek.kit.edu/1000168856/152378201
+dn_be7_t_xs_report.pdf    https://publikationen.bibliothek.kit.edu/1000120615/80274840
+dn_neutronics_fec2025.pdf https://conferences.iaea.org/event/392/papers/36142/files/13648-FEC2025_manuscript_Yuefeng_Qiu_DONES_neutronics_v0.2.pdf
+dn_li_leaks.pdf           https://publikationen.bibliothek.kit.edu/1000186278/168770142
+dn_neutronics_overview.pdf https://iris.enea.it/bitstream/20.500.12079/82948/1/Overview%20of%20recent%20advancements%20in%20IFMIF-DONES%20neutronics%20activities.pdf
+dn_lithium_systems.pdf    https://publikationen.bibliothek.kit.edu/1000185942/168333737
+dn_ics_advances.pdf       https://publikationen.bibliothek.kit.edu/1000174828/154977142
+dn_ics_shielding.pdf      https://publikationen.bibliothek.kit.edu/1000157383/150593835
+dn_li_loop_prelim.pdf     https://scipub.euro-fusion.org/wp-content/uploads/eurofusion/WPENSCPR18_19806_submitted-4.pdf
+dn_h_sensor.pdf           https://publikationen.bibliothek.kit.edu/1000154515/150062740
+dn_remote_maint.pdf       https://publikationen.bibliothek.kit.edu/1000186818/169350332
+dn_logistics_maint.pdf    https://publikationen.bibliothek.kit.edu/1000187158/169658325
+dn_maint_vr.pdf           https://publikationen.bibliothek.kit.edu/1000156559/150418381
+dn_sddr_accel.pdf         https://publikationen.bibliothek.kit.edu/1000164353/151672094
+dn_neutronics_isfnt.pdf   https://publikationen.bibliothek.kit.edu/1000163054/151500028
+dn_target_th.pdf          https://publikationen.bibliothek.kit.edu/1000172152/153391368
+dn_phrs_preprint.pdf      https://iris.unipa.it/retrieve/d294bd4d-be57-4819-bcb2-67af4ba34e94/RI_-_98_-_Pre-print.pdf
+dn_target_system.pdf      https://iris.enea.it/retrieve/3bdeaa4b-7d8d-49ae-878a-0ea96964360f/Advancements%20in%20the%20IFMIF-DONES%20target%20system%20for%20fusion%20%20materials%20irradiation.pdf
+dn_hftm_heat.pdf          https://scipub.euro-fusion.org/wp-content/uploads/eurofusion/WPENSCPR18_20013_submitted-4.pdf
+dn_n_hot_trap_eveda.pdf   https://jopss.jaea.go.jp/pdfdata/BB2015-1982.pdf
+dn_eveda_purif.pdf        https://www.ipfn.tecnico.ulisboa.pt/soft2010_abstractbook/pdf/P1-125.pdf
+dn_lifus6.pdf             https://www2.enea.it/it/Ricerca_sviluppo/documenti/ricerca-di-sistema-elettrico/fusione/2012/rds-2013-126.pdf
+dn_beam_instr_intro.pdf   https://arxiv.org/pdf/1601.04907
+dn_beam_instr_cas.pdf     https://arxiv.org/pdf/2009.10411

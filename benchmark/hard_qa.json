@@ -1,0 +1,128 @@
+[
+ {
+  "id": 201,
+  "domain": "AI Papers",
+  "question": "ONB-MACF depends on a computationally intensive dataset-mapping step. Doesn't this make the method impractical compared with other counterfactual generators?",
+  "question_type": "causal",
+  "answer": "Not necessarily. The dataset mapping (Algorithm 1, the coverage of the data by overlapping balls) is the single computationally intensive step and it only has to be computed once for a dataset and its classification model, which is the usual situation when a model is audited repeatedly; the mapping (distance matrix and dictionary) can be saved and reused. The mapping also reduces the search space from the number of instances to the number of balls in the coverage, so fewer comparisons are needed than in other instance-based counterfactual strategies. Once the mapping is available, ONB-MACF's speed is comparable to the other (slower) counterfactual methods and adequate for curated datasets of limited size."
+ },
+ {
+  "id": 202,
+  "domain": "AI Papers",
+  "question": "On the Saheart dataset, how does ONB-MACF compare with DiCE in terms of constraint violations and the YNN metric?",
+  "question_type": "comparative",
+  "answer": "On Saheart (Table 8), ONB-MACF has almost no constraint violations (0.005) and a perfect YNN of 1.000, whereas DiCE has 0.185 constraint violations and a YNN of only 0.425; both reach a success rate of 1.000. (DiCE has a slightly lower L0 norm, 1.835 vs 2.065, and redundancy 0.745 vs 0.815.)"
+ },
+ {
+  "id": 203,
+  "domain": "AI Papers",
+  "question": "In the REVEL framework, what Conciseness score does an explanation obtain when a single feature has absolute importance 1 and all others 0, and why is the metric built from the irrelevance of the features rather than their relevance?",
+  "question_type": "procedural",
+  "answer": "It obtains the best possible Conciseness score, 1 (the worst case, all features with absolute importance 1, gives 0). Conciseness is defined as the (normalised, 1/(f-1)) mean irrelevance of the features, i.e. the mean of 1 - |v_i|_1 over the feature importance vectors of the absolute importance matrix. Using the relevance |v_i| instead would give the mean relevance, and the most concise method would then score only 1/(f-1); the term is reversed so that the metric rewards explanations that use few features with high weight and is bounded with 1 as the best value."
+ },
+ {
+  "id": 204,
+  "domain": "AI Papers",
+  "question": "According to the REVEL case study on image classification, which of LIME and SHAP generalises better, and why?",
+  "question_type": "comparative",
+  "answer": "LIME. The authors conclude that SHAP focuses too much on the particular example being explained, whereas LIME is able to generalise better on the studied datasets (CIFAR10, CIFAR100, EMNIST, FashionMNIST)."
+ },
+ {
+  "id": 205,
+  "domain": "AI Papers",
+  "question": "How were the training, validation and test data split in the WinStat experiments, and why was blocked cross-validation not used?",
+  "question_type": "procedural",
+  "answer": "A chronological last-block split preserves the temporal order: a 70-30 train-test partition, with the validation set taken as the second-to-last block of the training segment. Blocked cross-validation was explicitly avoided because of its stationarity requirement and the prohibitive retraining costs associated with long sequences; the protocol gives an unbiased out-of-sample estimate while respecting order constraints."
+ },
+ {
+  "id": 206,
+  "domain": "AI Papers",
+  "question": "In the WinStat study, what happened to the advantage of the window-statistics encodings when the decoder inputs were randomly permuted, and what does this indicate?",
+  "question_type": "predictive",
+  "answer": "Under the shuffle-based stress tests (decoder inputs randomly permuted) the advantage of the proposed encodings collapsed, while conventional baselines such as Informer, TUPE and RoPE were less sensitive to the permutation. This confirms that their benefits come from the learned order-sensitive local/semantic temporal structure rather than from extra capacity."
+ },
+ {
+  "id": 207,
+  "domain": "AI Papers",
+  "question": "According to the Bayesian significance analysis in the WinStat paper, how does WinStatFlex compare statistically with RoPE and TUPE?",
+  "question_type": "comparative",
+  "answer": "The Bayesian signed-rank tests show a clear statistical advantage of WinStatFlex over the standard baselines, but only practical equivalence (the region of practical equivalence, ROPE) with RoPE and TUPE: WinStatFlex is not shown to be significantly better than these two."
+ },
+ {
+  "id": 208,
+  "domain": "AI Papers",
+  "question": "According to the ZeroDiff paper, why do GAN-based generative zero-shot learning methods deteriorate when only limited training data are available?",
+  "question_type": "causal",
+  "answer": "GANs are fragile under limited data: the generator/discriminator over-fit the few seen-class samples and the learned visual-semantic correlation becomes spurious rather than substantial (the discriminator's critic-score gap between training and held-out real seen features, Delta_adv, grows as the training set shrinks), together with mode collapse; f-VAEGAN alleviates mode collapse by combining a VAE and a GAN but the problem remains. ZeroDiff counters this with diffusion augmentation (infinite noised features), supervised-contrastive representations and multi-view discriminators with mutual learning."
+ },
+ {
+  "id": 209,
+  "domain": "AI Papers",
+  "question": "Which hyper-parameters of ZeroDiff were studied in its sensitivity analysis?",
+  "question_type": "factual",
+  "answer": "Three main hyper-parameters: the mutual-learning loss weight lambda_mu (Eq. 15), the smoothing factor gamma that controls the smoothing of the noise-to-data (N2D) ratio reweighting (Eq. 14), and the number of synthesized samples per unseen class n_syn. The method is robust to gamma, and N2D reweighting is consistently better than without it."
+ },
+ {
+  "id": 210,
+  "domain": "AI Papers",
+  "question": "How does the GPAIS paper distinguish General-Purpose AI Systems from Artificial General Intelligence, and are foundation models the only way to build GPAIS?",
+  "question_type": "comparative",
+  "answer": "The paper treats AGI as a much more pretentious goal, a machine with the autonomy of a human being, whereas GPAIS is a more practical term that admits different levels of generality (closed-world and open-world GPAIS, with different degrees of autonomy and capabilities). Foundation models are an important category of GPAIS but not the only one: other strategies do not use broad pre-training followed by fine-tuning, e.g. AutoML-Zero, which automatically discovers new AI algorithms from a set of tasks."
+ },
+ {
+  "id": 211,
+  "domain": "DONES",
+  "question": "Why must the lithium curtain thickness of the IFMIF-DONES target be monitored so precisely, and what reduction is allowed?",
+  "question_type": "causal",
+  "answer": "The Li curtain must be 25 mm thick and the maximum allowable reduction margin along the beam direction is only 1 mm: a local reduction above 2 mm could let the deuteron beam deposit excessive power on the back-plate of the target vacuum chamber behind the lithium curtain, leading to its rupture."
+ },
+ {
+  "id": 212,
+  "domain": "DONES",
+  "question": "The IFMIF-DONES lithium jet is 260 mm wide and the beam footprint, counting the tails, may extend up to 250 mm horizontally. How much margin is left on each side, and why is it needed?",
+  "question_type": "procedural",
+  "answer": "(260 - 250) / 2 = 5 mm on each side. The margin avoids the beam impacting the lithium channel walls (the nominal footprint is about 50 mm x 200 mm, extending to 250 mm horizontally with the tails)."
+ },
+ {
+  "id": 213,
+  "domain": "DONES",
+  "question": "Compare the radiation environment and access conditions for diagnostics located close to the target vacuum chamber, in the Target Interface Room and in the Li loop cell of IFMIF-DONES.",
+  "question_type": "comparative",
+  "answer": "Close to the target vacuum chamber (inside the Test Cell) the absorbed dose is of the order of 100 MGy per full-power year (Si-equivalent) and only remote-handling access is possible, within 15-20 days per year (the target is replaced yearly). In the Target Interface Room, 8-10 m upstream of the target, it is 1-2 MGy/fpy, again with remote-handling access only within 15-20 days per year. In the Li loop cell the doses are of the order of kGy, the rooms operate in argon atmosphere and hands-on/hands-off access is possible within 15-20 days per year."
+ },
+ {
+  "id": 214,
+  "domain": "DONES",
+  "question": "What would happen to the dose level in the IFMIF-DONES lithium loop cell if the Be-7 were not removed by the cold trap, and which cold-leg temperature was recommended?",
+  "question_type": "predictive",
+  "answer": "Without removing the Be-7 to the cold trap (0% cold trap efficiency case) the dose level in the lithium loop cell would reach several Sv/h. A cold-leg temperature of 300 degrees C is considered a good operating temperature: Be-7 is then confined in the lithium trap cell (the heat exchanger and cold leg would need additional shielding if the cold trap were not in operation). This came from a 192-case parametric multi-physics study (Be-7 mass transfer + MCNP6 gamma transport)."
+ },
+ {
+  "id": 215,
+  "domain": "DONES",
+  "question": "Compare the integral target-assembly design with the Bayonet concept for the IFMIF-DONES lithium target.",
+  "question_type": "comparative",
+  "answer": "In the integral version the Target Assembly is fully welded and must be replaced as a single unit. In the Bayonet concept only the backplate is replaced: it is connected to the fixed part (the target vacuum chamber) by a mechanism with a sealing flange. The Bayonet reduces the amount of activated material to dispose of and simplifies target refurbishment, but its sealing mechanism is exposed to high irradiation doses that may degrade the seal and lead to failure, so its performance and lifespan are the main challenges (long-term exposure tests are being prepared)."
+ },
+ {
+  "id": 216,
+  "domain": "DONES",
+  "question": "What are the maximum load and fully extended length of the telescopic mast of the IFMIF-DONES Active Cells Maintenance Crane, and what is its positioning repeatability?",
+  "question_type": "factual",
+  "answer": "The ACMC telescope has a maximum load of 3.25 t and is 16.30 m long when fully extended (360 degree rotation, 4 degrees of freedom X, Y, Z, RZ), with a repeatability of +/-10 mm in X, Y and Z and +/-1 degree in RZ."
+ },
+ {
+  "id": 217,
+  "domain": "DONES",
+  "question": "How would an omnidirectional mobile platform (OMP) that fails while carrying a load be rescued in the IFMIF-DONES logistics concept?",
+  "question_type": "procedural",
+  "answer": "First the cylinders that lift the pallet are lowered so that the failed OMP can come out from under the pallet; then a rescue unit is attached to the failed OMP through an electrical connector and lowers its free-spinning wheels so that it can be towed away. The rescue unit can be attached on two of the OMP's orthogonal sides. (Each OMP lifts the pallet by 40 mm, travels at up to 0.3 m/s and has a battery range of 3000 m at maximum load.)"
+ },
+ {
+  "id": 218,
+  "domain": "DONES",
+  "question": "Why is the shutdown dose-rate field around the MEBT of the DONES accelerator in full operation similar to that during commissioning, despite the increased irradiation?",
+  "question_type": "causal",
+  "answer": "Because of the high beam losses in the commissioning high-power beam dump (HPBD): during commissioning the HPBD copper cone receives a very high deposition (125 kW), so the commissioning dose field is already high; in both cases the dominant source near the MEBT is the high RFQ losses (plus scraper deposition, 1.2 kW in the MEBT). The study therefore recommends prioritising shielding at the HPBD entrance."
+ }
+]

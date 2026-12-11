@@ -1,0 +1,25 @@
+# Model weights (downloaded with scripts/fetch_embed_model.py; 218 MB, above GitHub's file limit)
+solution/embed_model/model.safetensors
+solution/embed_model/README.md
+# Built submissions
+*.zip
+# Local evaluation data (PDF corpora are not redistributable) and run outputs
+local_eval/corpus/
+local_eval/corpus_rep/
+local_eval/corpus_big/
+local_eval/corpus_huge/
+local_eval/extra_docs/
+local_eval/results/
+local_eval/logs/
+local_eval/cache/
+local_eval/sample_qa.json
+# Paper sources are kept outside this repository
+*.pdf
+*.tex
+*.bib
+*.cls
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/

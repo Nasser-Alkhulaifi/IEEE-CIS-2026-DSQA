@@ -1,0 +1,20 @@
+{
+ "201": "computed once per dataset/model (reusable, saved) AND reduces search space to balls (fewer comparisons) / comparable speed afterwards",
+ "202": "ONB-MACF const. violations 0.005 vs DiCE 0.185 AND YNN 1.000 vs 0.425",
+ "203": "score 1 (best) AND reason: mean relevance would give the most concise method only 1/(f-1) / reversed so that few high-weight features score high (bounded 0..1)",
+ "204": "LIME generalises better; SHAP focuses too much on the example being explained",
+ "205": "70-30 chronological last-block split with validation = second-to-last block of training AND blocked CV avoided due to stationarity requirement and prohibitive retraining cost",
+ "206": "advantage collapsed (baselines less sensitive) AND indicates gains come from order-sensitive local/semantic structure",
+ "207": "practically equivalent (ROPE) to RoPE and TUPE (while significantly better than standard baselines)",
+ "208": "over-fitting/fragility under limited data making the visual-semantic correlation spurious (and/or mode collapse); a mention of ZeroDiff's remedy not required",
+ "209": "lambda_mu (mutual learning weight), gamma (N2D smoothing), n_syn (synthesised samples per unseen class) - at least the first two plus n_syn",
+ "210": "AGI = far more ambitious human-level autonomy vs GPAIS practical, graded generality AND foundation models not the only route (e.g. AutoML-Zero)",
+ "211": "25 mm thickness, only 1 mm reduction allowed (>2 mm locally dangerous) AND reason: excessive beam power on the back-plate -> rupture",
+ "212": "5 mm per side AND to avoid beam impact on the Li channel walls",
+ "213": "~100 MGy/fpy near TVC (RH only), 1-2 MGy/fpy at TIR (RH only), ~kGy in Li loop cell (Ar atmosphere, hands-on/off), 15-20 days/yr access",
+ "214": "several Sv/h AND 300 degrees C cold leg",
+ "215": "integral = fully welded TAA replaced as a whole; Bayonet = removable backplate via sealing flange: less activated waste/easier refurbishment but seal degradation under irradiation",
+ "216": "3.25 t, 16.30 m, +/-10 mm (and +/-1 deg RZ)",
+ "217": "lower the cylinders to come out from under the pallet AND rescue unit attaches via electrical connector and lowers free-spinning wheels",
+ "218": "attributed to high losses in the commissioning HPBD (and dominant RFQ losses)"
+}

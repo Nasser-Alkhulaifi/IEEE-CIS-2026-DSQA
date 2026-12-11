@@ -1,0 +1,22 @@
+{
+ "time_utc": "2026-12-06 13:26",
+ "status": "written before the ablation job was queued; no output exists",
+ "purpose": "Evidence for contribution C1 (Choquet-integral fusion) in the Phase 2 paper.",
+ "data": "126 local questions (organiser 25 = sample_qa.json; fresh 44, fresh2 41, fresh3 16) on corpus_rep, code = v10final (unchanged). Retrieval stage only, exactly as answer() runs it at level 0: anchored questions take the whole-paper path and are excluded (no fusion happens); for the others expansion, first stage and LLM P(Yes) judgements are run and the three Choquet criteria of every candidate are recorded.",
+ "gold": "organiser: regex GOLD (+ GOLD_DOC where given) from retrieval_bench.py (written 1 Dec from the reference answers); fresh sets: every (document, page) pair cited as evidence in the independent reference audit agents/audit/audit.json. A candidate is gold if it matches. Questions with no gold candidate among the reranked candidates are reported but cannot discriminate aggregators.",
+ "aggregators": {
+  "CQ": "Choquet with the shipped measure",
+  "WAM": "weighted arithmetic mean with the Shapley values of that measure (0.642, 0.127, 0.232) = its additive counterpart",
+  "LLM": "LLM P(Yes) only",
+  "HYB": "normalised hybrid lexical-dense score only",
+  "MEAN": "unweighted mean of the three"
+ },
+ "metrics": "hits@5 (first gold within top 5), hits@1, MRR of the first gold, paired first-gold-rank comparison CQ vs each other aggregator (wins/losses, two-sided sign test). Ties broken by candidate order.",
+ "rule": [
+  "Claim that Choquet beats its additive counterpart only if hits@5(CQ) - hits@5(WAM) >= 2 AND CQ has more paired rank wins than losses vs WAM.",
+  "If |hits@5(CQ) - hits@5(WAM)| <= 1: report the two as equivalent in ranking quality and present the Choquet form for its interpretability (Shapley/interaction), with no accuracy claim.",
+  "If WAM beats CQ by >= 2 hits@5: report it as a negative result.",
+  "Claim that fusing the three signals helps only if hits@5(CQ) >= max(hits@5(LLM), hits@5(HYB)) + 2.",
+  "Report all numbers whatever the outcome."
+ ]
+}

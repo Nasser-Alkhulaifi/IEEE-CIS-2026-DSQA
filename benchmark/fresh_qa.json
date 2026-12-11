@@ -1,0 +1,310 @@
+[
+ {
+  "id": 401,
+  "domain": "DONES",
+  "question_type": "factual",
+  "question": "According to the Be-7 radiation dose assessment of the IFMIF-DONES lithium loop, what fraction of the Be-7 activity is still present 10 days after shutdown?",
+  "answer": "About 87.8 % (87.79 %) of the Be-7 activity remains after 10 days."
+ },
+ {
+  "id": 402,
+  "domain": "DONES",
+  "question_type": "factual",
+  "question": "Which parts of the lithium loop were kept in the simplified geometry model used to assess the Be-7 dose in the IFMIF-DONES lithium loop?",
+  "answer": "Only the heat exchanger (HX), the cold leg and the cold trap, where the Be-7 is deposited."
+ },
+ {
+  "id": 403,
+  "domain": "DONES",
+  "question_type": "comparative",
+  "question": "In the OpenModelica simulation of Be-7 deposition in the DONES lithium loop, where does most of the Be-7 deposit when the cold trap efficiency is 0 %?",
+  "answer": "In the cold leg: about 93.9 % deposits there and 6.1 % in HX1 (0 % in the cold trap)."
+ },
+ {
+  "id": 404,
+  "domain": "DONES",
+  "question_type": "factual",
+  "question": "Up to which deuteron energy does the FZK-05 evaluation of deuteron cross sections on lithium extend, and in which year was it released?",
+  "answer": "Up to 50 MeV; released in 2005."
+ },
+ {
+  "id": 405,
+  "domain": "DONES",
+  "question_type": "procedural",
+  "question": "For a Faraday cup with permanent magnets, what is the cyclotron radius of a secondary electron with 10 eV of perpendicular kinetic energy in a 10 mT field, and why is the magnetic field used?",
+  "answer": "About 1 mm; the field makes the secondary electrons spiral around the field lines so that they cannot escape the cup (secondary-electron suppression)."
+ },
+ {
+  "id": 406,
+  "domain": "DONES",
+  "question_type": "procedural",
+  "question": "For a beam current transformer whose toroid has A_L of about 10,000 nH/turn^2, with a 30-turn secondary winding and a 10 ohm load, what is the low cut-off frequency, and what distortion does it cause for long low-duty-cycle linac pulses?",
+  "answer": "About 180 Hz; the signal has no DC component, so long pulses show 'droop' (the output decays along the pulse)."
+ },
+ {
+  "id": 407,
+  "domain": "DONES",
+  "question_type": "factual",
+  "question": "In the DONES accelerator, from what energy and up to what energy does the RFQ accelerate the deuterons?",
+  "answer": "From 100 keV (LEBT injection) up to 5 MeV."
+ },
+ {
+  "id": 408,
+  "domain": "DONES",
+  "question_type": "causal",
+  "question": "Why is it so important for DONES to characterise the beam at each acceleration stage before moving on, according to the HEBT diagnostics design?",
+  "answer": "Because the compact design does not allow special beam diagnostics to be integrated along the beamline, so the beam cannot be fully characterised once the accelerator is fully assembled."
+ },
+ {
+  "id": 409,
+  "domain": "DONES",
+  "question_type": "factual",
+  "question": "What gamma dose rate is expected in the high-radiation areas of the DONES HEBT where diagnostics are installed?",
+  "answer": "Between 1 and 10 Sv/h (with a neutron fluence of about 1e8 cm^-2 s^-1)."
+ },
+ {
+  "id": 410,
+  "domain": "DONES",
+  "question_type": "comparative",
+  "question": "How does the beam configuration of the full IFMIF, as described for the EVEDA lithium test loop, differ from that of DONES?",
+  "answer": "IFMIF uses two 40 MeV deuteron beams with a total current of 250 mA on a lithium stream at 20 m/s, whereas DONES uses a single 40 MeV, 125 mA beam (lithium at 15 m/s)."
+ },
+ {
+  "id": 411,
+  "domain": "DONES",
+  "question_type": "factual",
+  "question": "In the conjugated heat transfer study of the DONES high flux test module, how much faster is the helium flow in the long-side mini-channels than in the short-side ones, and what range of Reynolds numbers results?",
+  "answer": "About 35 % higher velocity in the long-side channels; Reynolds numbers range from about 1500 to 10200."
+ },
+ {
+  "id": 412,
+  "domain": "DONES",
+  "question_type": "factual",
+  "question": "During maintenance of the IFMIF-DONES hydrogen trap, which activated corrosion product dominates the dose rate, and roughly what value does it reach for 8 kg of yttrium and a 100 micrometre lithium film?",
+  "answer": "56Co dominates, at about 494 microSv/h in contact for 8 kg Y and a 100 micrometre Li film, closely followed by 58Co (about 484 microSv/h); the total is about 1420 microSv/h (1.42 mSv/h). 54Mn contributes only about 91 microSv/h."
+ },
+ {
+  "id": 413,
+  "domain": "DONES",
+  "question_type": "factual",
+  "question": "What maximum hydrogen and nitrogen concentrations in the lithium does the IFMIF-DONES impurity control system target?",
+  "answer": "Hydrogen at most 10 wppm and nitrogen at most 30 wppm (O and C at most 10 wppm)."
+ },
+ {
+  "id": 414,
+  "domain": "DONES",
+  "question_type": "factual",
+  "question": "What getter material is used for nitrogen removal in the IFMIF-DONES lithium impurity control system, and what is its optimal working temperature?",
+  "answer": "A titanium-based sponge, optimally at about 550-600 C."
+ },
+ {
+  "id": 415,
+  "domain": "DONES",
+  "question_type": "factual",
+  "question": "What major design updates were made to the IFMIF-DONES lithium impurity control system regarding the nominal lithium temperature and the flow through the traps?",
+  "answer": "The nominal Li temperature was raised from 250 C to 300 C and the flow rate through the traps was tripled (with independent replacement of each trap)."
+ },
+ {
+  "id": 416,
+  "domain": "DONES",
+  "question_type": "procedural",
+  "question": "In the preliminary design of the DONES lithium loop, what head is required from the electromagnetic pump of the impurity control system (EMP-2), and how is it obtained?",
+  "answer": "0.105 MPa: the highest total pressure drop, 95.5 kPa (93 kPa through the purification loop plus 2.54 kPa back-pressure), increased by a 10 % margin."
+ },
+ {
+  "id": 417,
+  "domain": "DONES",
+  "question_type": "procedural",
+  "question": "What overall pressure drop was calculated for the primary heat removal system of the DONES lithium loop, and what head is then required from the main electromagnetic pump EMP-1?",
+  "answer": "0.4 MPa, so EMP-1 needs 0.44 MPa with a 10 % margin."
+ },
+ {
+  "id": 418,
+  "domain": "DONES",
+  "question_type": "factual",
+  "question": "In the laser-based surface measurement tests for the IFMIF-DONES lithium jet diagnostics, what laser spot diameter was measured at 8 m and how large was the standard deviation of the height measurement?",
+  "answer": "A 3.8 mm spot at 8 m (2 mm at 4.5 m); the standard deviation stayed below 0.4 mm."
+ },
+ {
+  "id": 419,
+  "domain": "DONES",
+  "question_type": "factual",
+  "question": "How does the IFMIF-DONES maintenance manual define Class A workers?",
+  "answer": "Workers receiving an effective dose above 6 mSv per year (or an equivalent dose above 15 mSv/yr for the lens of the eye or above 150 mSv/yr for the skin and extremities)."
+ },
+ {
+  "id": 420,
+  "domain": "DONES",
+  "question_type": "factual",
+  "question": "For the exchange of the HEBT scraper in IFMIF-DONES, what type and method of maintenance apply, and how is the room classified during maintenance?",
+  "answer": "Preventive maintenance by remote handling with the beam off; the room is 'limited permanence' (yellow) during maintenance (forbidden/red during operation)."
+ },
+ {
+  "id": 421,
+  "domain": "DONES",
+  "question_type": "causal",
+  "question": "What was identified as the dominant radiation source in the IFMIF-DONES Target Interface Room and accelerator vault, and how were the simulations simplified?",
+  "answer": "Back-streaming neutrons from the target through the beam duct; a surface source at the TIR boundary was generated so the test cell source need not be recalculated each time."
+ },
+ {
+  "id": 422,
+  "domain": "DONES",
+  "question_type": "factual",
+  "question": "What payload capacity and positioning accuracy does the AGV proposed for maintenance of the IFMIF-DONES TLIC have?",
+  "answer": "A KUKA UTV-2 omnidirectional AGV with 3 t payload and 3 mm accuracy."
+ },
+ {
+  "id": 423,
+  "domain": "DONES",
+  "question_type": "factual",
+  "question": "Into which seismic categories are the safety-class components of DONES classified?",
+  "answer": "Four: SC1/SF (structural and functional characteristics preserved), SC1/S (structural function only), SC2 (no damage to SC1) and non-seismic."
+ },
+ {
+  "id": 424,
+  "domain": "DONES",
+  "question_type": "factual",
+  "question": "What measurement accuracy and acquisition times are expected from the AMCW LiDAR proposed for monitoring the IFMIF-DONES lithium target surface?",
+  "answer": "About 100 micrometre accuracy (with 550 MHz modulation), under 1 ms per point and under 100 ms per line."
+ },
+ {
+  "id": 425,
+  "domain": "DONES",
+  "question_type": "procedural",
+  "question": "In the thermal-hydraulic model of the IFMIF-DONES lithium target, what inlet velocity is imposed on the 25 x 260 mm^2 nozzle cross-section and what target flow velocity does it correspond to?",
+  "answer": "1.875 m/s at the inlet, corresponding to the 15 m/s target flow velocity (inlet temperature 300 C)."
+ },
+ {
+  "id": 426,
+  "domain": "DONES",
+  "question_type": "predictive",
+  "question": "What is the nominal operating temperature of the titanium-sponge hydrogen trap of the IFMIF-DONES lithium impurity control system?",
+  "answer": "False premise: the hydrogen trap uses yttrium as getter; the titanium-based sponge is used for nitrogen removal, optimally at 550-600 C."
+ },
+ {
+  "id": 427,
+  "domain": "AI Papers",
+  "question_type": "factual",
+  "question": "In the Bulyan paper's experiments on MNIST and CIFAR-10, how many honest and Byzantine workers were used, and with what mini-batch sizes?",
+  "answer": "30 non-Byzantine and 9 Byzantine workers; mini-batches of 83 images (MNIST) and 128 images (CIFAR-10)."
+ },
+ {
+  "id": 428,
+  "domain": "AI Papers",
+  "question_type": "comparative",
+  "question": "According to the Bulyan paper, how does Bulyan's convergence speed compare with plain averaging for typically used batch sizes?",
+  "answer": "It is comparable to averaging, the fastest aggregation rule, which however does not withstand a single Byzantine worker."
+ },
+ {
+  "id": 429,
+  "domain": "AI Papers",
+  "question_type": "causal",
+  "question": "According to the Krum paper, can linear combinations of the workers' gradients, such as averaging, be made Byzantine resilient?",
+  "answer": "No: no linear combination is resilient even to a single Byzantine worker, which motivates Krum."
+ },
+ {
+  "id": 430,
+  "domain": "AI Papers",
+  "question_type": "factual",
+  "question": "Which general-purpose agent does the GPAIS paper give as an example of multi-modality, and which modalities does it use?",
+  "answer": "Gato, which can use text and images."
+ },
+ {
+  "id": 431,
+  "domain": "AI Papers",
+  "question_type": "procedural",
+  "question": "In the proof that (i) implies (ii) in Theorem 4.1 of the lush spaces paper, which property of the points 2*pi*k/n is used to group the indices?",
+  "answer": "The points 2*pi*k/n (k = 1..n) form a 2*pi/n-net of [0, 2*pi], so the indices can be split into disjoint groups according to the nearest such angle."
+ },
+ {
+  "id": 432,
+  "domain": "AI Papers",
+  "question_type": "factual",
+  "question": "According to Proposition 2.5 of the lush spaces paper, what follows for X* when X has the Radon-Nikodym property and numerical index 1?",
+  "answer": "X* is lush."
+ },
+ {
+  "id": 433,
+  "domain": "AI Papers",
+  "question_type": "factual",
+  "question": "What is proved in the section on lush renormings of the lush spaces paper?",
+  "answer": "That a separable Banach space containing an isomorphic copy of c0 can be equivalently renormed to be lush (and hence to have numerical index 1)."
+ },
+ {
+  "id": 434,
+  "domain": "AI Papers",
+  "question_type": "comparative",
+  "question": "On the Great Apes DNA classification task with sequences of length 2^20, what accuracy does Mamba-7M reach compared with HyenaDNA-1.4M?",
+  "answer": "81.31 % for Mamba-7M versus 54.87 % for HyenaDNA-1.4M (random guessing is 20 %)."
+ },
+ {
+  "id": 435,
+  "domain": "AI Papers",
+  "question_type": "comparative",
+  "question": "In the Mamba paper's zero-shot evaluations, how does the average accuracy of Mamba-790M compare with that of Pythia-1B?",
+  "answer": "57.1 for Mamba-790M versus 51.9 for Pythia-1B."
+ },
+ {
+  "id": 436,
+  "domain": "AI Papers",
+  "question_type": "factual",
+  "question": "How does the ONB-MACF paper summarise its results graphically, and how are the metric values transformed for these plots?",
+  "answer": "With radial plots; all metrics are rescaled to 0-1 so that higher values mean better performance."
+ },
+ {
+  "id": 437,
+  "domain": "AI Papers",
+  "question_type": "factual",
+  "question": "In OneSearch's online A/B tests, by how much did adding RQ-OPQ and long behaviour sequences improve item CTR and PV CTR?",
+  "answer": "Item CTR +1.45 % and PV CTR +1.40 %."
+ },
+ {
+  "id": 438,
+  "domain": "AI Papers",
+  "question_type": "comparative",
+  "question": "In OneSearch's ablation of multi-view behaviour sequence injection, which removal hurts order HR@350 the most?",
+  "answer": "Removing the short behaviour sequence (Seq_short): -3.43 % HR@350 for orders."
+ },
+ {
+  "id": 439,
+  "domain": "AI Papers",
+  "question_type": "causal",
+  "question": "In the REVEL experiments, how does the Prescriptivity metric behave as the number of features in the explanation increases, and why?",
+  "answer": "It gets worse, because more features require more changes in the white-box model to change the prediction (fewer features need fewer changes)."
+ },
+ {
+  "id": 440,
+  "domain": "AI Papers",
+  "question_type": "factual",
+  "question": "Which image datasets are used as benchmarks in the REVEL paper?",
+  "answer": "CIFAR10, CIFAR100, FashionMNIST and EMNIST (balanced)."
+ },
+ {
+  "id": 441,
+  "domain": "AI Papers",
+  "question_type": "comparative",
+  "question": "In SimCLR, with a batch size of 256 trained for 100 epochs, how does square-root learning-rate scaling compare with linear scaling?",
+  "answer": "Square-root scaling reaches 62.8 % versus 57.5 % with linear scaling."
+ },
+ {
+  "id": 442,
+  "domain": "AI Papers",
+  "question_type": "factual",
+  "question": "What top-1 ImageNet linear evaluation accuracy does SimCLR reach with a ResNet-50 (4x) encoder, and with a standard ResNet-50?",
+  "answer": "76.5 % top-1 with ResNet-50 (4x) and 69.3 % with ResNet-50."
+ },
+ {
+  "id": 443,
+  "domain": "AI Papers",
+  "question_type": "procedural",
+  "question": "In ZeroDiff's ablation on AWA2, how much does adding the diffusion discriminator D_diff to the generator plus adversarial discriminator baseline improve the harmonic mean H?",
+  "answer": "From 67.0 to 72.9, about +5.9 points."
+ },
+ {
+  "id": 444,
+  "domain": "AI Papers",
+  "question_type": "factual",
+  "question": "In the definition of (alpha, f)-Byzantine resilience given in the Bulyan paper's appendix, what range does alpha take?",
+  "answer": "alpha is an angle in [0, pi/2] (with f an integer between 0 and n)."
+ }
+]

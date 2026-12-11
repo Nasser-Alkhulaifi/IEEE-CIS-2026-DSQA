@@ -1,0 +1,142 @@
+[
+ {
+  "id": 301,
+  "domain": "DONES",
+  "question_type": "procedural",
+  "question": "If all the lithium released in the IFMIF-DONES cold-trap leak scenario spread evenly over its catcher panel, how deep would the lithium layer be, and would the panel contain it?",
+  "answer": "About 1.074 m3 of lithium is released in the C-trap failure and collected in a 1800 mm x 1800 mm x 360 mm catcher panel. Spread evenly: depth = 1.074 m3 / (1.8 m x 1.8 m = 3.24 m2) = 0.33 m (about 33 cm), which is less than the 360 mm panel depth, so the panel can contain it."
+ },
+ {
+  "id": 302,
+  "domain": "DONES",
+  "question_type": "comparative",
+  "question": "Among the lithium leakage accident scenarios studied for the IFMIF-DONES lithium system rooms, which leak produces the highest peak ambient dose equivalent rate, and how does it compare with a rupture of the primary heat exchanger?",
+  "answer": "The cold-trap (C-trap) leakage gives the highest peak H*(10) rate, about 130 mSv/h, compared with about 94 mSv/h for the Primary Heat Exchanger (PHX) rupture; these two are the most severe radiological conditions."
+ },
+ {
+  "id": 303,
+  "domain": "DONES",
+  "question_type": "factual",
+  "question": "Which nuclear reactions dominate 7Be production in the IFMIF-DONES lithium, and in what proportions?",
+  "answer": "7Be is produced in the d-Li interactions mainly by 7Li(d,2n)7Be (about 83.1 %) and 6Li(d,n)7Be (about 14.5 %)."
+ },
+ {
+  "id": 304,
+  "domain": "DONES",
+  "question_type": "procedural",
+  "question": "From the equilibrium 7Be mass and activity quoted for the IFMIF-DONES lithium loop, what specific activity does 7Be have, and is that consistent with its half-life?",
+  "answer": "The equilibrium inventory is about 150 mg of 7Be corresponding to 1.89e15 Bq, i.e. about 1.26e16 Bq/g. Theoretical: lambda = ln2/(53.3 d x 86400 s/d) = 1.5e-7 1/s; atoms per gram = 6.022e23/7.017 = 8.6e22; specific activity = 1.3e16 Bq/g, consistent (within ~3%)."
+ },
+ {
+  "id": 305,
+  "domain": "DONES",
+  "question_type": "procedural",
+  "question": "What dose-rate target is used to judge whether the area around the IFMIF-DONES hydrogen trap is acceptable for workers, how is it derived, and what measure achieves it?",
+  "answer": "The acceptable annual dose limit for workers is 20 mSv/year, which with 243 work days per year corresponds to about 10 uSv/h. In normal operation the dose rate is up to 15.1 mSv/h in contact and 0.31 mSv/h at 1 m from the H-trap; a 30 cm thick concrete wall placed at 1 m from the trap reduces the dose rate to acceptable levels."
+ },
+ {
+  "id": 306,
+  "domain": "DONES",
+  "question_type": "comparative",
+  "question": "Compare the average beam power deposited in the IFMIF-DONES high-power beam dump during Phase 2 (RFQ/MEBT) commissioning and Phase 3 (SRF linac) commissioning.",
+  "answer": "Phase 2 runs at 5 MeV with a 20% duty cycle (up to two months of integrated beam time): 125 mA x 5 MeV = 625 kW peak, i.e. about 125 kW average. Phase 3 runs at 40 MeV with 1% duty cycle, depositing a total of 50 kW in the HPBD. So Phase 2 deposits more average power (about 125 kW vs 50 kW), although at much lower energy."
+ },
+ {
+  "id": 307,
+  "domain": "DONES",
+  "question_type": "factual",
+  "question": "How does the maximum neutron energy in IFMIF-DONES compare with fusion neutrons, and what activation reaction becomes relevant for the high-energy part of the spectrum?",
+  "answer": "DONES neutrons extend up to about 55 MeV, versus 14 MeV for D-T fusion neutrons. Above about 16 MeV reactions such as O-16(n,2n)O-15 become relevant, producing short-lived O-15 (half-life 122 s) that emits 0.5 MeV (annihilation) gamma rays."
+ },
+ {
+  "id": 308,
+  "domain": "DONES",
+  "question_type": "factual",
+  "question": "What tritium production rate is expected in IFMIF-DONES per full-power year, in mass and activity?",
+  "answer": "About 3.78 g of tritium per full-power year, corresponding to about 1.35e15 Bq/fpy."
+ },
+ {
+  "id": 309,
+  "domain": "DONES",
+  "question_type": "causal",
+  "question": "Why does each IFMIF-DONES system have to be designed for an availability above 90%?",
+  "answer": "Because the plant as a whole must reach an overall availability of 70%; since the systems operate in series, each system (e.g. the Test Systems with its remote maintenance) must guarantee more than 90% availability, so maintenance must be planned and performed in an optimal sequence."
+ },
+ {
+  "id": 321,
+  "domain": "AI Papers",
+  "question_type": "procedural",
+  "question": "In the WinStat paper, the window size heuristic suggests a fraction of the sequence length. For the TINA dataset with L = 288 sampled every 30 s, what window would the heuristic give, what window was actually used, and why?",
+  "answer": "The heuristic uses roughly L/4 to L/3, i.e. 72 to 96 steps for L = 288 (and the 30-second sampling motivates broad context), but GPU memory constraints forced the authors to cap the window at w = 60 (roughly the last half hour, 60 x 30 s)."
+ },
+ {
+  "id": 322,
+  "domain": "AI Papers",
+  "question_type": "causal",
+  "question": "Why does SimCLR use the representation before the projection head, rather than the projection output, for downstream tasks?",
+  "answer": "Because the contrastive loss induces a loss of information in the projection output z = g(h): g is trained to be invariant to the data transformations, so it removes information (e.g. colour or orientation of objects) that can be useful downstream; the layer before the nonlinear projection (h) keeps more information and gives much better (over 10% higher) linear evaluation accuracy."
+ },
+ {
+  "id": 323,
+  "domain": "AI Papers",
+  "question_type": "comparative",
+  "question": "According to the SimCLR paper, what is the advantage of the normalized temperature-scaled cross-entropy loss over margin-based objectives such as the triplet loss?",
+  "answer": "With l2 normalization (cosine similarity) and a temperature, NT-Xent weights the different negatives by their relative hardness, so an appropriate temperature helps the model learn from hard negatives; other objectives such as logistic or margin (triplet) losses do not weigh negatives by hardness, so they need semi-hard negative mining, and even then perform worse."
+ },
+ {
+  "id": 324,
+  "domain": "AI Papers",
+  "question_type": "procedural",
+  "question": "With SimCLR's square-root learning-rate scaling, what learning rate is used for a batch size of 4096, and how does it compare with linear scaling?",
+  "answer": "Square-root scaling: LR = 0.075 x sqrt(4096) = 0.075 x 64 = 4.8. Linear scaling: LR = 0.3 x 4096/256 = 4.8. They coincide at batch size 4096, SimCLR's default."
+ },
+ {
+  "id": 325,
+  "domain": "AI Papers",
+  "question_type": "causal",
+  "question": "Why does Mamba use real-valued rather than complex-valued state-space parameters by default?",
+  "answer": "Real values work well for all but one of their tasks; the authors hypothesize that the complex-real trade-off relates to the continuous-discrete spectrum of data modalities: complex numbers help for continuous modalities (audio, video) but not for discrete ones (text, DNA)."
+ },
+ {
+  "id": 326,
+  "domain": "AI Papers",
+  "question_type": "causal",
+  "question": "How does Mamba's selective scan avoid the memory cost of the expanded state, and why does this matter?",
+  "answer": "Instead of materialising the expanded state (scan inputs of size B x L x D x N) in GPU HBM, it loads the SSM parameters (Delta, A, B, C) from HBM into fast SRAM, performs the discretisation and recurrence in SRAM, and writes only the outputs (B x L x D) back to HBM (kernel fusion), with recomputation in the backward pass; this avoids IO between GPU memory levels, which dominates the cost, making the recurrent scan fast and memory-efficient."
+ },
+ {
+  "id": 327,
+  "domain": "AI Papers",
+  "question_type": "factual",
+  "question": "Counterfactual methods such as Growing Spheres or DiCE rely on random sampling. Does ONB-MACF share this reproducibility problem?",
+  "answer": "No. Unlike methods based on random modifications or feature swapping, ONB-MACF is deterministic: it uses the data morphology (overlap-number-of-balls hyperspheres and their centres/projections) to delineate class boundaries and generate candidates, so it yields the same counterfactuals each time (and closer counterfactuals)."
+ },
+ {
+  "id": 328,
+  "domain": "AI Papers",
+  "question_type": "comparative",
+  "question": "In the GPAIS paper, what distinguishes open-world GPAIS from closed-world GPAIS, and why do the authors consider the open-world setting important?",
+  "answer": "Closed-world GPAIS handle a fixed set of tasks known beforehand, while open-world GPAIS acknowledge unknown and unforeseen tasks that may arise over time; the authors argue that to advance GPAIS it is crucial to explore open-world approaches able to operate in dynamic, unfamiliar environments, dealing with new tasks with limited data by exploiting previous knowledge."
+ },
+ {
+  "id": 329,
+  "domain": "AI Papers",
+  "question_type": "causal",
+  "question": "In the REVEL experiments on image data, why do SHAP-based explainers obtain the best robustness scores, while LIME's robustness degrades as its sigma parameter increases?",
+  "answer": "SHAP methods choose neighbours in a stable way, whereas LIME generates its neighbour examples less stably as sigma grows: increasing sigma enlarges the neighbourhood, and therefore increases the diversity of the generated neighbours, which makes LIME explanations vary more."
+ },
+ {
+  "id": 330,
+  "domain": "AI Papers",
+  "question_type": "causal",
+  "question": "Why did the OneSearch authors compare against the real online system instead of building an offline multi-stage cascade (MCA) baseline as in OneSug?",
+  "answer": "Because an offline combination of models cannot accurately reflect the performance of the online system: real e-commerce platforms use multiple recall mechanisms and complex ranking with thousands of feature combinations, so simulating each stage with one model would give an unfair offline comparison. They therefore compare with the outputs of the real online MCA (onlineMCA)."
+ },
+ {
+  "id": 331,
+  "domain": "AI Papers",
+  "question_type": "comparative",
+  "question": "Large diffusion models such as Stable Diffusion have shown zero-shot classification ability. Why does ZeroDiff consider its own use of diffusion fundamentally different for zero-shot learning?",
+  "answer": "Those large models do not ensure that unseen classes are excluded from their training data and rely on huge parameter counts and training sets, so they break the ZSL setting; ZeroDiff uses diffusion in its core sense, as a generative paradigm that learns data distributions by denoising noised data (to augment limited seen-class data and strengthen visual-semantic correlation), and does not violate the ZSL premise that unseen classes are never seen in training."
+ }
+]
